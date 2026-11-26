@@ -278,7 +278,7 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/Actions-By-Signs" target="_blank">🔗 Actions By Signs – Main Repository</a>
+  <em>This repository is currently maintained privately.</em>
 </p>
 
 <hr />
