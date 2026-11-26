@@ -262,6 +262,27 @@
 
 <hr />
 
+<h3>🖐️ Actions By Signs – Real-Time Computer Vision & Gesture Engine</h3>
+<p><strong>(Work in progress - Independent personal project)</strong></p>
+
+<p>
+  A real-time Computer Vision and AI interaction engine designed to turn standard webcams into touchless control interfaces. <strong>Actions By Signs</strong> combines classical geometric image processing with modern neural landmark models to detect hands, facial expressions, eye gaze, full-body posture, and geometric shapes simultaneously—translating stable visual signs into configurable system and application actions.
+</p>
+
+<ul>
+  <li>🛠 <strong>Stack:</strong> Python 3.11, OpenCV 5.1, MediaPipe 1.2 (Tasks API), NumPy &amp; uv (<code>pyproject.toml</code> + <code>uv.lock</code>).</li>
+  <li>🏗️ <strong>Architecture:</strong> Modular pipeline organized across decoupled layers (<code>camera</code>, <code>detectors</code>, <code>geometry</code>, <code>ui</code>, <code>actions</code>) with centralized <code>AppConfig</code> and per-stage latency benchmarking (capture, inference, draw FPS).</li>
+  <li>⚡ <strong>Core Features:</strong> Dual-hand 21-landmark tracking with per-finger state, palm/back orientation &amp; pinch detection; 478-point face &amp; iris mesh (EAR, blink counter, gaze direction, head pose); 33-point body posture &amp; rep counter; and adaptive geometric shape inspector.</li>
+  <li>🤖 <strong>AI &amp; Action Engine:</strong> Integrates MediaPipe <code>HandLandmarker</code>, <code>FaceLandmarker</code>, <code>PoseLandmarker</code>, and <code>GestureRecognizer</code> with a <code>OneEuroFilter2D</code> smoother and a profile-driven <code>ActionEngine</code> (<code>actions.json</code>) featuring frame-stability debounce, cooldowns, and Windows virtual-key execution.</li>
+  <li>🧪 <strong>Quality &amp; Testing:</strong> Shielded by automated <code>pytest</code> unit suites covering synthetic hand landmarks, eye aspect ratio, gaze estimation, polygon/shape classification, <code>OneEuroFilter2D</code>, and action debounce/profile logic.</li>
+</ul>
+
+<p>
+  <a href="https://github.com/agussantinelli/Actions-By-Signs" target="_blank">🔗 Actions By Signs – Main Repository</a>
+</p>
+
+<hr />
+
 ### 🏎️ VUELTA F1NAL – Advanced Racing Analytics Platform
 **(Work in progress - Independent personal project)**
 
