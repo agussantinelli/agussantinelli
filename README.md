@@ -199,6 +199,28 @@
   <a href="https://github.com/agussantinelli/GitData" target="_blank">🔗 GitData – Main Repository</a>   •
   <a href="https://git-data-web.vercel.app" target="_blank">✨ Live Showcase</a>
 </p>
+
+<hr />
+
+### 🖐️ Actions By Signs – Real-Time Computer Vision & Touchless Control Engine  
+**(Independent Personal Project)**
+<p>
+  A real-time Computer Vision and Human-Computer Interaction engine built to turn standard webcams into touchless desktop interfaces. <b>Actions By Signs</b> combines classical geometric image processing with neural landmark models to detect hands, facial landmarks, blinks, posture, and shapes—powering interactive 2D/3D air canvases, hands-free screen control, and configurable system actions.
+</p>
+
+<ul>
+  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, MediaPipe 1.2 (Tasks API), NumPy 2.4, <b>uv</b> (pyproject.toml + uv.lock) & <b>pytest</b> 9.2.</li>
+  <li>🏗 <b>Architecture:</b> Decoupled real-time pipeline (camera, detectors, geometry, ui, actions) with centralized AppConfig, single shared BGR→RGB inference, dynamic detector pausing, and per-stage FPS benchmarking.</li>
+  <li>🎨 <b>Interactive 2D & 3D Air Canvases:</b> Smooth 2D air drawing (OneEuroFilter2D) with geometric corrector, <i>Auto-Shape</i>, and PNG export, plus a NumPy 3D perspective engine supporting 7 solids with guided drawing-to-3D creation, rotation, and bimanual scaling.</li>
+  <li>🖱️ <b>Touchless Control & Action Engine:</b> Native Windows input via ctypes featuring a floating <b>Hand Scroller</b>, <b>Full Air Mouse</b> (intent-pose gating, anti-jump click freeze, ESC safety lock), hands-free <b>Blink Scroll & Wink Clicks</b>, and profile-driven actions (actions.json).</li>
+  <li>👁️ <b>Real-Time Vision & Shape Inspector:</b> Dual-hand 21-landmark tracking, 478-point face & iris mesh (EAR, blinks, gaze, head pose), 33-point body posture, and adaptive 2D geometric shape detection with live area, perimeter, and angle inspection.</li>
+
+</ul>
+
+<p>
+  <em>This repository is currently maintained privately.</strong>.</em>
+</p>
+
 <hr />
 
 ### 🎮 BuyJugador – Gaming Inventory & Sales System  
@@ -258,27 +280,6 @@
 <p>
   <a href="https://github.com/martin-ratti/TP-Ahorcado" target="_blank">🔗 Ahorcado – Main Repository</a>   •
   <a href="https://martin-ratti.github.io/TP-Ahorcado" target="_blank">🔗 Live Demo</a>
-</p>
-
-<hr />
-
-### 🖐️ Actions By Signs – Real-Time Computer Vision & Touchless Control Engine  
-**(Independent Personal Project)**
-<p>
-  A real-time Computer Vision and Human-Computer Interaction engine built to turn standard webcams into touchless desktop interfaces. <b>Actions By Signs</b> combines classical geometric image processing with neural landmark models to detect hands, facial landmarks, blinks, posture, and shapes—powering interactive 2D/3D air canvases, hands-free screen control, and configurable system actions.
-</p>
-
-<ul>
-  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, MediaPipe 1.2 (Tasks API), NumPy 2.4, <b>uv</b> (pyproject.toml + uv.lock) & <b>pytest</b> 9.2.</li>
-  <li>🏗 <b>Architecture:</b> Decoupled real-time pipeline (camera, detectors, geometry, ui, actions) with centralized AppConfig, single shared BGR→RGB inference, dynamic detector pausing, and per-stage FPS benchmarking.</li>
-  <li>🎨 <b>Interactive 2D & 3D Air Canvases:</b> Smooth 2D air drawing (OneEuroFilter2D) with geometric corrector, <i>Auto-Shape</i>, and PNG export, plus a NumPy 3D perspective engine supporting 7 solids with guided drawing-to-3D creation, rotation, and bimanual scaling.</li>
-  <li>🖱️ <b>Touchless Control & Action Engine:</b> Native Windows input via ctypes featuring a floating <b>Hand Scroller</b>, <b>Full Air Mouse</b> (intent-pose gating, anti-jump click freeze, ESC safety lock), hands-free <b>Blink Scroll & Wink Clicks</b>, and profile-driven actions (actions.json).</li>
-  <li>👁️ <b>Real-Time Vision & Shape Inspector:</b> Dual-hand 21-landmark tracking, 478-point face & iris mesh (EAR, blinks, gaze, head pose), 33-point body posture, and adaptive 2D geometric shape detection with live area, perimeter, and angle inspection.</li>
-
-</ul>
-
-<p>
-  <em>This repository is currently maintained privately.</strong>.</em>
 </p>
 
 <hr />
