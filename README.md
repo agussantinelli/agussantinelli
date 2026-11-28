@@ -71,6 +71,10 @@
 - **Software Engineering:** TDD (Test-Driven Development), ATDD (Acceptance Test-Driven Development), BDD (Behavior-Driven Development), Clean Code principles
 - **Agile & Workflows:** Kanban, Semantic Commits, Role Rotation, CI/CD pipelines
 
+### 👁️ Computer Vision & AI
+- **Libraries & Frameworks:** OpenCV, MediaPipe, NumPy
+- **Capabilities:** Real-Time Object & Landmark Tracking, 2D/3D Air Canvases, Homography, Touchless HCI
+  
 <hr />
 
 ## 🧩 Highlighted projects
