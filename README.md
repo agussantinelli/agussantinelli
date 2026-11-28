@@ -262,23 +262,23 @@
 
 <hr />
 
-<h3>🖐️ Actions By Signs – Real-Time Computer Vision & Gesture Engine</h3>
-<p><strong>(Work in progress - Independent personal project)</strong></p>
-
+### 🖐️ Actions By Signs – Real-Time Computer Vision & Touchless Control Engine  
+**(Independent Personal Project)**
 <p>
-  A real-time Computer Vision and AI interaction engine designed to turn standard webcams into touchless control interfaces. <strong>Actions By Signs</strong> combines classical geometric image processing with modern neural landmark models to detect hands, facial expressions, eye gaze, full-body posture, and geometric shapes simultaneously—translating stable visual signs into configurable system and application actions.
+  A real-time Computer Vision and Human-Computer Interaction engine built to turn standard webcams into touchless desktop interfaces. <b>Actions By Signs</b> combines classical geometric image processing with neural landmark models to detect hands, facial landmarks, blinks, posture, and shapes—powering interactive 2D/3D air canvases, hands-free screen control, and configurable system actions.
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> Python 3.11, OpenCV 5.1, MediaPipe 1.2 (Tasks API), NumPy &amp; uv (<code>pyproject.toml</code> + <code>uv.lock</code>).</li>
-  <li>🏗️ <strong>Architecture:</strong> Modular pipeline organized across decoupled layers (<code>camera</code>, <code>detectors</code>, <code>geometry</code>, <code>ui</code>, <code>actions</code>) with centralized <code>AppConfig</code> and per-stage latency benchmarking (capture, inference, draw FPS).</li>
-  <li>⚡ <strong>Core Features:</strong> Dual-hand 21-landmark tracking with per-finger state, palm/back orientation &amp; pinch detection; 478-point face &amp; iris mesh (EAR, blink counter, gaze direction, head pose); 33-point body posture &amp; rep counter; and adaptive geometric shape inspector.</li>
-  <li>🤖 <strong>AI &amp; Action Engine:</strong> Integrates MediaPipe <code>HandLandmarker</code>, <code>FaceLandmarker</code>, <code>PoseLandmarker</code>, and <code>GestureRecognizer</code> with a <code>OneEuroFilter2D</code> smoother and a profile-driven <code>ActionEngine</code> (<code>actions.json</code>) featuring frame-stability debounce, cooldowns, and Windows virtual-key execution.</li>
-  <li>🧪 <strong>Quality &amp; Testing:</strong> Shielded by automated <code>pytest</code> unit suites covering synthetic hand landmarks, eye aspect ratio, gaze estimation, polygon/shape classification, <code>OneEuroFilter2D</code>, and action debounce/profile logic.</li>
+  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, MediaPipe 1.2 (Tasks API), NumPy 2.4, <b>uv</b> (pyproject.toml + uv.lock) & <b>pytest</b> 9.2.</li>
+  <li>🏗 <b>Architecture:</b> Decoupled real-time pipeline (camera, detectors, geometry, ui, actions) with centralized AppConfig, single shared BGR→RGB inference, dynamic detector pausing, and per-stage FPS benchmarking.</li>
+  <li>🎨 <b>Interactive 2D & 3D Air Canvases:</b> Smooth 2D air drawing (OneEuroFilter2D) with geometric corrector, <i>Auto-Shape</i>, and PNG export, plus a NumPy 3D perspective engine supporting 7 solids with guided drawing-to-3D creation, rotation, and bimanual scaling.</li>
+  <li>🖱️ <b>Touchless Control & Action Engine:</b> Native Windows input via ctypes featuring a floating <b>Hand Scroller</b>, <b>Full Air Mouse</b> (intent-pose gating, anti-jump click freeze, ESC safety lock), hands-free <b>Blink Scroll & Wink Clicks</b>, and profile-driven actions (actions.json).</li>
+  <li>👁️ <b>Real-Time Vision & Shape Inspector:</b> Dual-hand 21-landmark tracking, 478-point face & iris mesh (EAR, blinks, gaze, head pose), 33-point body posture, and adaptive 2D geometric shape detection with live area, perimeter, and angle inspection.</li>
+
 </ul>
 
 <p>
-  <em>This repository is currently maintained privately.</em>
+  <em>This repository is currently maintained privately.</strong>.</em>
 </p>
 
 <hr />
