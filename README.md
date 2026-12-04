@@ -226,6 +226,28 @@
 
 <hr />
 
+### 📊 Data By Frames – Real-Time Multi-Domain Computer Vision & Analytics Engine  
+**(Independent Personal Project)**
+<p>
+  A real-time Computer Vision and video analytics engine built as the open-scene sibling to <b>Actions By Signs</b> to run neural inference and multi-object tracking on everyday hardware at fluid 1.0x playback. <b>Data By Frames</b> combines an asynchronous detector pipeline, 2D Kalman tracking, and sequential PyrLK optical flow across live screen capture, local MP4s, and RTSP streams—powering specialized domain engines for sports broadcasts, urban traffic, and retail stores.
+</p>
+
+<ul>
+  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, YOLOv8 (<b>ONNX Runtime</b>), MediaPipe 1.2 (EfficientDet-Lite2), NumPy 2.4, <b>Win32 GDI</b>, <b>FPDF2</b>, Matplotlib, <b>uv</b> &amp; <b>pytest</b> (72 tests).</li>
+  <li>🏗 <b>Architecture &amp; Real-Time Pipeline:</b> Decoupled capture, detection, tracking, and analytics layers featuring non-blocking daemon inference, 2D Kalman + PyrLK sequential recovery, scene-cut resets, per-stage FPS benchmarking, and synchronized MP4 + JSONL recording.</li>
+  <li>⚽ <b>Sports Analytics (Broadcast Football):</b> HSV + CIE Lab convex pitch hull excluding stands, 18D torso-and-short color descriptors for striped kits, 2-NN referee isolation, strict goal-area goalkeeper rules, hybrid ball tracking, and live possession HUD.</li>
+  <li>🚗 <b>Urban Traffic &amp; PDF Reports:</b> Classified multi-vehicle counting, 2.0s periodic color re-validation, stopped and <i>WRONG WAY</i> alerts with evidence crops, homography speed estimation, and automated 220 DPI multi-page PDF reports + CSV/JSON.</li>
+  <li>🏪 <b>Retail Flow &amp; Offline Evaluation:</b> Doorway foot-crossing detection with nested-box suppression (IN/OUT, unique visitors, dwell time, occupancy), interactive mouse LINE/ROI editor, plus offline YOLO crop extraction and Precision/Recall/F1/MOTA evaluation.</li>
+</ul>
+
+<p>
+  <em>This repository is currently maintained privately.</em> 
+  <br><br>    
+  &nbsp;•&nbsp; <a href="https://agussantinelli.github.io/Data-By-Frames-Showcase/" target="_blank">✨ Live Showcase</a>
+</p>
+
+<hr />
+
 ### 🎮 BuyJugador – Gaming Inventory & Sales System  
 **(Academic group project – UTN FRRO)**
 <p>
