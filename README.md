@@ -41,7 +41,8 @@
   - 🏎️ **Predictive Motorsport Data:** Synchronizing decades of historical racing records with real-time telemetry to power high-fidelity outcome prediction engines in **VUELTA F1NAL**.
   - 📝 **Student Productivity Ecosystems:** Streamlining academic life through automated performance tracking and data-driven insights with the **GradeSync** ecosystem.
   - 🧬 **Developer Intelligence Analytics:** Extracting the true "Technical DNA" from GitHub profiles using a mathematical inference engine to generate interactive widgets and dynamic SVG dashboards with **GitData**.
-  - 🖐️ **Computer Vision & Gesture AI:** Engineering **Actions By Signs**, a real-time human-computer interaction engine combining OpenCV and MediaPipe landmarks to translate hands, gaze, posture, and geometry into system actions.
+  - 🖐️ **Touchless HCI & Gesture AI:** Engineering **Actions By Signs**, a real-time human-computer interaction engine combining OpenCV and MediaPipe landmarks to translate hands, gaze, posture, and geometry into system actions.
+  - 📊 **Real-Time Video Analytics & Vision AI:** Engineering **Data By Frames**, a decoupled multi-object tracking engine (YOLOv8 ONNX, 2D Kalman, PyrLK optical flow) extracting live telemetry from broadcast sports, urban traffic, and retail spaces.
 
 <hr />
 
@@ -72,7 +73,7 @@
 - **Agile & Workflows:** Kanban, Semantic Commits, Role Rotation, CI/CD pipelines
 
 ### 👁️ Computer Vision & AI
-- **Libraries & Frameworks:** OpenCV, MediaPipe, NumPy
+- **Libraries & Frameworks:** OpenCV, MediaPipe, NumPy, Multi-Object Tracking (Kalman, PyrLK)
 - **Capabilities:** Real-Time Object & Landmark Tracking, 2D/3D Air Canvases, Homography, Touchless HCI
   
 <hr />
