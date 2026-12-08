@@ -88,11 +88,11 @@
 
 <div class="project-summary">
   <ul>
-    <li> <strong>🛠 Stack:</strong> Next.js 16+ (App Router), React 19.2+, Material UI 7.3+, ASP.NET Core 9.0+ (C#) & PostgreSQL. </li>
-    <li> <strong>🏗️ Architecture:</strong> Clean Architecture with optimized data access and hybrid rendering (SSR/SSG). </li>
-    <li> <strong>⚡ Features:</strong> Multi-asset management, real-time market data caching, automated Excel imports with pre-validation logic, FinanzAI (real-time streaming assistant), interactive Chart.js dashboards, and a premium Neon-Dark theme with optimized accessibility. </li>
-    <li> <strong>🛡️ Security & Logic:</strong> Google Identity OAuth 2.0, reCAPTCHA v2 protection, and Zod-based strict schema validation for all financial payloads. </li>
-    <li> <strong>🧪 Testing:</strong> <strong>800+ unit & integration tests</strong> (Moq, Vitest, MSW, xUnit), 10+ critical E2E flows with Playwright and comprehensive coverage of key business logic. </li>
+    <li> <strong>🛠 Stack:</strong> React 19.2 (Vite 6.4, React Router 7, TanStack Query 5, TypeScript 5, Material UI 7.3), <strong>ASP.NET Core 10.0</strong> (Minimal APIs, C#), EF Core 10, <strong>SQL Server</strong>, QuestPDF &amp; ClosedXML. </li>
+    <li> <strong>🏗️ Architecture:</strong> Clean Architecture with Repository &amp; Unit of Work patterns, Minimal APIs, Polly resilience (StandardResilienceHandler), MemoryCache, and TanStack Query server-state synchronization. </li>
+    <li> <strong>⚡ Features:</strong> Multi-asset management, live market data caching (Yahoo Finance, CoinGecko, DolarAPI), automated Excel imports with pre-validation, <strong>FinanzAI</strong> (OpenRouter + Streamdown real-time streaming assistant), PDF/Excel executive reports, interactive Chart.js dashboards, and a Neon-Dark theme. </li>
+    <li> <strong>🛡️ Security &amp; Logic:</strong> Encrypted <strong>JWE (JSON Web Encryption)</strong> auth with configurable <strong>Session Killer</strong>, BCrypt, Google Identity OAuth 2.0, reCAPTCHA v2 protection, and strict Zod schema validation for all financial payloads. </li>
+    <li> <strong>🧪 Testing &amp; CI/CD:</strong> <strong>800+ unit &amp; integration tests</strong> (233 xUnit &amp; Moq tests on .NET 10 Backend + Vitest, MSW &amp; Testing Library on Frontend), 10+ critical E2E flows with Playwright, and automated <strong>GitHub Actions</strong> CI/CD. </li>
   </ul>
 </div>
 
