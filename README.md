@@ -57,12 +57,12 @@
 - **Logic & Validation:** Zod (Strict Schema Validation), JWT (Dual-Token Auth), OpenAPI (Swagger 3.0)
 
 ### 💻 Frontend, Mobile & Desktop
-- **React**, **Astro**, **Next.js**, **Angular**, **React Native**, **Blazor WASM**, **Windows Forms**
+- **React**, **Astro**, **Next.js**, **Angular**, **React Native**, **WinUI 3**, **Blazor WASM**, **Windows Forms**
 - **UI & State:** Nanostores (Atomic), Zustand, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Sileo (Gooey Notifications)
 - **Core Strategy:** Islands Architecture (Selective Hydration), Mobile-First, SEO-First
 
 ### 🗄️ Databases & Infrastructure
-- **PostgreSQL**, **MySQL**, **SQL Server**, **Cloudinary** (Asset Management)
+- **PostgreSQL**, **MySQL**, **SQL Server**, **SQLite**, **Cloudinary** (Asset Management)
 - **ORM / Tooling:** Prisma, Drizzle ORM, EF Core, Hibernate, ADO.NET
 - **Testing Ecosystem:** Playwright (E2E), Cypress (E2E), Vitest, React Testing Library, MSW (Semantic Mocking), Faker.js, Karma, Jasmine, xUnit, JUnit 5, Mockito
 - **DevOps & Cloud:** GitHub Actions (CI/CD), Vercel, Railway, Docker, pnpm Workspaces, Maven
@@ -269,6 +269,26 @@
 
 <hr />
 
+### 💳 FinanzApp Desktop – Zero-Knowledge Wealth & Investment Manager  
+**(Independent personal project)**
+<p>
+  A high-performance, <strong>100% offline-first</strong> native Windows 11 evolution of the FinanzApp ecosystem, engineered for individual investors who demand mathematical precision and complete data sovereignty. Built on a <strong>Zero-Knowledge local SQLite</strong> core, it consolidates multi-currency portfolios (Argentine &amp; US Stocks, CEDEARs, Crypto, Bonds) with live dual ARS/USD valuation, separate latent vs. realized P&amp;L tracking, implicit CEDEAR CCL parity, executive PDF/Excel reporting, and native Windows 11 integrations—without ever sending portfolio data to external servers.
+</p>
+
+<ul>
+  <li>🛠 <strong>Stack:</strong> .NET 10 (LTS), C# 14, <strong>WinUI 3 (Windows App SDK)</strong>, ASP.NET Core 10 Minimal APIs, EF Core 10, <strong>SQLite</strong>, QuestPDF (SVG charts) &amp; ClosedXML.</li>
+  <li>🏗 <strong>Architecture:</strong> Strict 8-project Clean Architecture with strict MVVM (CommunityToolkit.Mvvm, 10 native views, ADR-008 UI/Data isolation), Rich Domain Model, Repository + Unit of Work, and persistent offline cache (CotizacionCache &amp; PortafolioSnapshot).</li>
+  <li>⚡ <strong>Financial Engine &amp; Desktop Exclusives:</strong> Weighted-average cost basis (PPP), dedicated <strong>Realized P&amp;L</strong> for partial/full sales, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, 6 live market desks + 8 global exchange schedules, and dual Offline/AI (OpenRouter) Excel/CSV import.</li>
+  <li>🔐 <strong>Windows 11 Native Experience:</strong> Optional <strong>Windows Hello / PIN / CredUI</strong> startup lock, background price alerts with native <strong>Windows 11 Toast notifications</strong>, instant <strong>Ctrl+H Privacy Mode</strong>, and 1-click safe SQLite Backup/Restore (.bak).</li>
+  <li>🧪 <strong>Testing &amp; CI/CD:</strong> <strong>208/208 automated unit &amp; integration tests</strong> (xUnit, Moq &amp; SQLite in-memory), 0 NuGet vulnerabilities, and automated <strong>GitHub Actions</strong> CI with coverage reporting.</li>
+</ul>
+
+<p>
+  <em>This repository is currently maintained privately.</em>
+</p>
+
+<hr />
+
 ### 💰 ImpulsaMe – Java Crowdfunding Platform  
 **(Academic group project – UTN FRRO)**
 <p>
@@ -348,26 +368,6 @@ The first modern Formula 1 statistics platform designed to centralize live race 
 <p>
   <a href="https://github.com/agussantinelli/Promiedos-NBA-FrontEnd" target="_blank">🔗 Promiedos NBA – FrontEnd</a>   •
   <a href="https://github.com/agussantinelli/Promiedos-NBA-BackEnd" target="_blank">🔗 Promiedos NBA – BackEnd</a>
-</p>
-
-<hr />
-
-### 💳 FinanzApp Desktop – Advanced Wealth & Asset Management  
-**(Work in progress - Independent personal project)**
-<p>
-  A high-performance desktop implementation of the FinanzApp ecosystem, specifically engineered for Windows 11 to provide professional-grade asset tracking. This native solution centralizes fragmented multi-currency portfolios—including Stocks, Crypto, and Bonds—into a robust core driven by SQL Server. By utilizing native Windows materials and a sophisticated financial math engine, it delivers real-time Profit/Loss analytics and transaction integrity with the fluidity of a premium desktop experience.
-</p>
-
-<ul>
-  <li>🛠 <strong>Stack:</strong> WinUI 3 (Windows App SDK), C# 12, EF Core 8.0 & SQL Server.</li>
-  <li>🏗 <strong>Architecture:</strong> Modern MVVM implementation utilizing CommunityToolkit.Mvvm for reactive state management and decoupled business logic.</li>
-  <li>⚡ <strong>Core Features:</strong> Real-time investment dashboards, comprehensive transactional auditing (Buy/Sell/Fees), and complex multi-asset Profit/Loss calculations.</li>
-  <li>✨ <strong>Windows 11 Experience:</strong> Fluid interface leveraging native <strong>Mica</strong> and <strong>Acrylic</strong> materials for an OS-integrated, premium look and feel.</li>
-  <li>🗄️ <strong>Enterprise Motor:</strong> Robust data persistence and integrity managed via SQL Server and Entity Framework Core for high-frequency financial operations.</li>
-</ul>
-
-<p>
-  <em>This repository is currently maintained privately.</em>
 </p>
 
 <hr />
