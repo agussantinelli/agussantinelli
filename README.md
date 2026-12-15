@@ -122,27 +122,6 @@
 </p>
 <hr />
 
-### 🚗 EstacionAR – Smart Parking Ecosystem  
-**(Independent group project)**
-
-<p>
-  A native Android parking reservation platform transforming how drivers find, book, and pay for parking in high-density Argentine cities (focused on Rosario, Santa Fe). Originally prototyped in React Native/Expo and migrated to <strong>100% Native Kotlin + Jetpack Compose</strong> for maximum performance, EstacionAR digitalizes traditional parking operations across Drivers, Garage Owners, and Admins—combining hybrid maps, real-time pricing, Mercado Pago payments, Google Wallet passes, live CameraX QR check-in/out, and AES-256-GCM offline resilience for underground garages.
-</p>
-
-<ul>
-  <li>🛠 <strong>Stack:</strong> Decoupled 2-repository ecosystem — <strong>Android Native</strong> (Kotlin 2.2.10, AGP 9.4.1, Jetpack Compose Material 3, Retrofit 2, Coil, FCM) + <strong>Backend API</strong> (Node.js 22, Express 5.2, TypeScript 5.9, Prisma 5.21, PostgreSQL 16, Docker).</li>
-  <li>🏗 <strong>Architecture & Logic:</strong> <strong>4-layer Clean Architecture + MVVM</strong> with Type-Safe Navigation (7 role-based graphs) and manual DI (<code>AppContainer</code>) on Android; <strong>15-module Domain Backend (12-file blueprint)</strong> with atomic <code>prisma.$transaction</code> anti-overbooking, <code>node-cron</code> jobs, and Code-First OpenAPI 3.1 via Zod.</li>
-  <li>🗺️ <strong>Maps, QR & Offline Resilience:</strong> Dual hybrid map engine (<strong>Google Maps Compose + OpenStreetMap <code>osmdroid</code></strong> with <code>LruCache</code>), live <strong>CameraX + ML Kit</strong> QR scanner, <strong>ZXing</strong> QR generator, <strong>AES-256-GCM (<code>AndroidKeyStore</code> + DataStore)</strong> encrypted offline cache, and zero-latency in-memory Demo Mode.</li>
-  <li>🛡️ <strong>Payments, AI & Security:</strong> JWT + Google OAuth 2.0 + reCAPTCHA v2, <strong>Mercado Pago Checkout Pro</strong> (HMAC-SHA256 webhooks, <code>estacionar://</code> Deep Links, tiered refunds), <strong>Google Wallet Passes</strong> (JWT RS256), <strong>Firebase Cloud Messaging</strong>, <strong>OpenRouter AI</strong> request evaluation, Cloudinary streaming uploads, and <strong>PDFKit / ExcelJS</strong> executive reports.</li>
-  <li>🧪 <strong>Testing & Quality:</strong> Zero-regression suite with <strong>1,456 Backend tests</strong> (124 files, Vitest + Supertest) and <strong>122 Android tests</strong> (37 files: 26 JVM + 11 Compose UI/E2E), automated <strong>GitHub Actions</strong> CI/CD, and <strong>SonarCloud</strong> Quality Gates (≥ 80% coverage, Security Rating A).</li>
-</ul>
-
-<p>
-  <em>These repositories are currently maintained privately.</em>
-</p>
-
-<hr />
-
 ### 🎓 Sysacad Next – University Management System
 **(Independent Reengineering)**
 <p>
@@ -326,6 +305,27 @@
 <p>
   <a href="https://github.com/martin-ratti/TP-Ahorcado" target="_blank">🔗 Ahorcado – Main Repository</a>   •
   <a href="https://martin-ratti.github.io/TP-Ahorcado" target="_blank">🔗 Live Demo</a>
+</p>
+
+<hr />
+
+### 🚗 EstacionAR – Smart Parking Ecosystem  
+**(Work in progress - Independent group project)**
+
+<p>
+  A native Android parking reservation platform transforming how drivers find, book, and pay for parking in high-density Argentine cities (focused on Rosario, Santa Fe). Originally prototyped in React Native/Expo and migrated to <strong>100% Native Kotlin + Jetpack Compose</strong> for maximum performance, EstacionAR digitalizes traditional parking operations across Drivers, Garage Owners, and Admins—combining hybrid maps, real-time pricing, Mercado Pago payments, Google Wallet passes, live CameraX QR check-in/out, and AES-256-GCM offline resilience for underground garages.
+</p>
+
+<ul>
+  <li>🛠 <strong>Stack:</strong> Decoupled 2-repository ecosystem — <strong>Android Native</strong> (Kotlin 2.2.10, AGP 9.4.1, Jetpack Compose Material 3, Retrofit 2, Coil, FCM) + <strong>Backend API</strong> (Node.js 22, Express 5.2, TypeScript 5.9, Prisma 5.21, PostgreSQL 16, Docker).</li>
+  <li>🏗 <strong>Architecture & Logic:</strong> <strong>4-layer Clean Architecture + MVVM</strong> with Type-Safe Navigation (7 role-based graphs) and manual DI (AppContainer) on Android; <strong>15-module Domain Backend (12-file blueprint)</strong> with atomic prisma.$transaction anti-overbooking, <code>node-cron</code> jobs, and Code-First OpenAPI 3.1 via Zod.</li>
+  <li>🗺️ <strong>Maps, QR & Offline Resilience:</strong> Dual hybrid map engine (<strong>Google Maps Compose + OpenStreetMap <code>osmdroid</code></strong> with <code>LruCache</code>), live <strong>CameraX + ML Kit</strong> QR scanner, <strong>ZXing</strong> QR generator, <strong>AES-256-GCM (<code>AndroidKeyStore</code> + DataStore)</strong> encrypted offline cache, and zero-latency in-memory Demo Mode.</li>
+  <li>🛡️ <strong>Payments, AI & Security:</strong> JWT + Google OAuth 2.0 + reCAPTCHA v2, <strong>Mercado Pago Checkout Pro</strong> (HMAC-SHA256 webhooks, <code>estacionar://</code> Deep Links, tiered refunds), <strong>Google Wallet Passes</strong> (JWT RS256), <strong>Firebase Cloud Messaging</strong>, <strong>OpenRouter AI</strong> request evaluation, Cloudinary streaming uploads, and <strong>PDFKit / ExcelJS</strong> executive reports.</li>
+  <li>🧪 <strong>Testing & Quality:</strong> Zero-regression suite with <strong>1,456 Backend tests</strong> (124 files, Vitest + Supertest) and <strong>122 Android tests</strong> (37 files: 26 JVM + 11 Compose UI/E2E), automated <strong>GitHub Actions</strong> CI/CD, and <strong>SonarCloud</strong> Quality Gates (≥ 80% coverage, Security Rating A).</li>
+</ul>
+
+<p>
+  <em>These repositories are currently maintained privately.</em>
 </p>
 
 <hr />
