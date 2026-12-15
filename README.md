@@ -49,7 +49,7 @@
 ## 🛠 Tech stack & skills
 
 ### ⌨️ Languages & Core
-- **TypeScript**, **JavaScript**, **C#**, **Java**, **SQL**, **HTML**, **CSS**
+- **TypeScript**, **JavaScript**, **Kotlin**, **C#**, **Java**, **SQL**, **HTML**, **CSS**
 
 ### ⚙️ Backend & Architecture
 - **Node.js**, **Fastify**, **Hono**, **Express**, **ASP.NET Core**, **Spring Boot**, **Jakarta EE**
@@ -57,7 +57,7 @@
 - **Logic & Validation:** Zod (Strict Schema Validation), JWT (Dual-Token Auth), OpenAPI (Swagger 3.0)
 
 ### 💻 Frontend, Mobile & Desktop
-- **React**, **Astro**, **Next.js**, **Angular**, **React Native**, **WinUI 3**, **Blazor WASM**, **Windows Forms**
+- **React**, **Astro**, **Next.js**, **Angular**, **Jetpack Compose**, **React Native**, **WinUI 3**, **Blazor WASM**, **Windows Forms**
 - **UI & State:** Nanostores (Atomic), Zustand, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Sileo (Gooey Notifications)
 - **Core Strategy:** Islands Architecture (Selective Hydration), Mobile-First, SEO-First
 
@@ -126,19 +126,19 @@
 **(Independent group project)**
 
 <p>
-  A high-end, mobile-first parking reservation platform transforming how drivers find and reserve parking in high-density urban areas. This ecosystem digitalizes traditional parking operations, eliminating physical friction through real-time geocoding and seamless payment integration. Designed to optimize urban flow in the Argentine market, the platform connects parking providers with drivers through a highly responsive interface, ensuring a frictionless experience for both parties.
+  A native Android parking reservation platform transforming how drivers find, book, and pay for parking in high-density Argentine cities (focused on Rosario, Santa Fe). Originally prototyped in React Native/Expo and migrated to <strong>100% Native Kotlin + Jetpack Compose</strong> for maximum performance, EstacionAR digitalizes traditional parking operations across Drivers, Garage Owners, and Admins—combining hybrid maps, real-time pricing, Mercado Pago payments, Google Wallet passes, live CameraX QR check-in/out, and AES-256-GCM offline resilience for underground garages.
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> Turborepo-managed Monorepo with React Native 0.76 (Expo 52), Node.js 22 (Express 5.2), and Prisma 5.21 (PostgreSQL 16).</li>
-  <li>🏗 <strong>Architecture & Logic:</strong> 11-layer Modular Clean Architecture with Feature-based design, automated Cron Jobs for expiration monitoring, and a shared type-safe contract via Zod.</li>
-  <li>🗺️ <strong>Maps & Geolocation:</strong> High-performance hybrid visualizer using WebView + Leaflet (OSM), price-aware dynamic markers, visual geofencing, and server-side Nominatim geocoding.</li>
-  <li>🛡️ <strong>Security & Logistics:</strong> Dual-Auth (JWT & Google OAuth 2.0), hardware-backed encryption (SecureStore), reCAPTCHA v2 bot protection, and native MercadoPago integration.</li>
-  <li>🧪 <strong>Testing & Quality:</strong> Zero-regression strategy with +3100 tests using Vitest/Supertest (Backend) and Jest/RNTL (Frontend), including automated Swagger/OpenAPI documentation testing.</li>
+  <li>🛠 <strong>Stack:</strong> Decoupled 2-repository ecosystem — <strong>Android Native</strong> (Kotlin 2.2.10, AGP 9.4.1, Jetpack Compose Material 3, Retrofit 2, Coil, FCM) + <strong>Backend API</strong> (Node.js 22, Express 5.2, TypeScript 5.9, Prisma 5.21, PostgreSQL 16, Docker).</li>
+  <li>🏗 <strong>Architecture & Logic:</strong> <strong>4-layer Clean Architecture + MVVM</strong> with Type-Safe Navigation (7 role-based graphs) and manual DI (<code>AppContainer</code>) on Android; <strong>15-module Domain Backend (12-file blueprint)</strong> with atomic <code>prisma.$transaction</code> anti-overbooking, <code>node-cron</code> jobs, and Code-First OpenAPI 3.1 via Zod.</li>
+  <li>🗺️ <strong>Maps, QR & Offline Resilience:</strong> Dual hybrid map engine (<strong>Google Maps Compose + OpenStreetMap <code>osmdroid</code></strong> with <code>LruCache</code>), live <strong>CameraX + ML Kit</strong> QR scanner, <strong>ZXing</strong> QR generator, <strong>AES-256-GCM (<code>AndroidKeyStore</code> + DataStore)</strong> encrypted offline cache, and zero-latency in-memory Demo Mode.</li>
+  <li>🛡️ <strong>Payments, AI & Security:</strong> JWT + Google OAuth 2.0 + reCAPTCHA v2, <strong>Mercado Pago Checkout Pro</strong> (HMAC-SHA256 webhooks, <code>estacionar://</code> Deep Links, tiered refunds), <strong>Google Wallet Passes</strong> (JWT RS256), <strong>Firebase Cloud Messaging</strong>, <strong>OpenRouter AI</strong> request evaluation, Cloudinary streaming uploads, and <strong>PDFKit / ExcelJS</strong> executive reports.</li>
+  <li>🧪 <strong>Testing & Quality:</strong> Zero-regression suite with <strong>1,456 Backend tests</strong> (124 files, Vitest + Supertest) and <strong>122 Android tests</strong> (37 files: 26 JVM + 11 Compose UI/E2E), automated <strong>GitHub Actions</strong> CI/CD, and <strong>SonarCloud</strong> Quality Gates (≥ 80% coverage, Security Rating A).</li>
 </ul>
 
 <p>
-  <em>This repository is currently maintained privately.</em>
+  <em>These repositories are currently maintained privately.</em>
 </p>
 
 <hr />
