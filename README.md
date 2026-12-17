@@ -52,21 +52,21 @@
 - **TypeScript**, **JavaScript**, **Kotlin**, **C#**, **Java**, **SQL**, **HTML**, **CSS**
 
 ### ⚙️ Backend & Architecture
-- **Node.js**, **Fastify**, **Hono**, **Express**, **ASP.NET Core**, **Spring Boot**, **Jakarta EE**
+- **Node.js**, **Fastify**, **Hono**, **Express**, **.NET 10 (ASP.NET Core Minimal APIs)**, **Spring Boot**, **Jakarta EE**
 - **Architecture:** Clean Architecture, Feature-Based Modular Monolith, Layered Design, 7-File Blueprint, REST & GraphQL APIs
-- **Logic & Validation:** Zod (Strict Schema Validation), JWT (Dual-Token Auth), OpenAPI (Swagger 3.0)
+- **Logic & Validation:** Zod (Strict Schema Validation), **JWE** (Encrypted Auth) & JWT (Dual-Token Auth), OpenAPI (Swagger 3.0)
 
 ### 💻 Frontend, Mobile & Desktop
 - **React**, **Astro**, **Next.js**, **Angular**, **Jetpack Compose**, **React Native**, **WinUI 3**, **Blazor WASM**, **Windows Forms**
-- **UI & State:** Nanostores (Atomic), Zustand, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Sileo (Gooey Notifications)
+- **UI & State:** TanStack Query (v5) & Virtual, Nanostores (Atomic), Zustand, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Chart.js, Streamdown, Sileo
 - **Core Strategy:** Islands Architecture (Selective Hydration), Mobile-First, SEO-First
 
 ### 🗄️ Databases & Infrastructure
 - **PostgreSQL**, **MySQL**, **SQL Server**, **SQLite**, **Cloudinary** (Asset Management)
-- **ORM / Tooling:** Prisma, Drizzle ORM, EF Core, Hibernate, ADO.NET
-- **Testing Ecosystem:** Playwright (E2E), Cypress (E2E), Vitest, React Testing Library, MSW (Semantic Mocking), Faker.js, Karma, Jasmine, xUnit, JUnit 5, Mockito
-- **DevOps & Cloud:** GitHub Actions (CI/CD), Vercel, Railway, Docker, pnpm Workspaces, Maven
-- **Quality & Security:** SonarQube / SonarCloud (Quality Gates), Helmet, Rate Limiting
+- **ORM / Tooling:** Prisma, Drizzle ORM, EF Core 10, Hibernate, ADO.NET, QuestPDF, ClosedXML
+- **Testing Ecosystem:** Playwright (E2E), Cypress (E2E), Vitest, React Testing Library, MSW (Semantic Mocking), Faker.js, Karma, Jasmine, xUnit, Moq, JUnit 5, Mockito
+- **DevOps & Cloud:** GitHub Actions (CI/CD), Vercel, Railway, Docker, MonsterASP.NET, pnpm Workspaces, Maven
+- **Quality & Security:** Sentry(Observability), SonarQube / SonarCloud (Quality Gates), Google OAuth 2.0 & reCAPTCHA v3, Helmet, Rate Limiting
 
 ### 🔄 Methodologies & Practices
 - **Software Engineering:** TDD (Test-Driven Development), ATDD (Acceptance Test-Driven Development), BDD (Behavior-Driven Development), Clean Code principles
@@ -88,17 +88,19 @@
 
 <div class="project-summary">
   <ul>
-    <li> <strong>🛠 Stack:</strong> React 19.2 (Vite 6.4, React Router 7, TanStack Query 5, TypeScript 5, Material UI 7.3), <strong>ASP.NET Core 10.0</strong> (Minimal APIs, C#), EF Core 10, <strong>SQL Server</strong>, QuestPDF &amp; ClosedXML. </li>
-    <li> <strong>🏗️ Architecture:</strong> Clean Architecture with Repository &amp; Unit of Work patterns, Minimal APIs, Polly resilience (StandardResilienceHandler), MemoryCache, and TanStack Query server-state synchronization. </li>
-    <li> <strong>⚡ Features:</strong> Multi-asset management, live market data caching (Yahoo Finance, CoinGecko, DolarAPI), automated Excel imports with pre-validation, <strong>FinanzAI</strong> (OpenRouter + Streamdown real-time streaming assistant), PDF/Excel executive reports, interactive Chart.js dashboards, and a Neon-Dark theme. </li>
-    <li> <strong>🛡️ Security &amp; Logic:</strong> Encrypted <strong>JWE (JSON Web Encryption)</strong> auth with configurable <strong>Session Killer</strong>, BCrypt, Google Identity OAuth 2.0, reCAPTCHA v2 protection, and strict Zod schema validation for all financial payloads. </li>
-    <li> <strong>🧪 Testing &amp; CI/CD:</strong> <strong>800+ unit &amp; integration tests</strong> (233 xUnit &amp; Moq tests on .NET 10 Backend + Vitest, MSW &amp; Testing Library on Frontend), 10+ critical E2E flows with Playwright, and automated <strong>GitHub Actions</strong> CI/CD. </li>
+    <li> <strong>🛠 Stack:</strong> React 19.2 (Vite 6.4, React Router 7, TanStack Query 5 &amp; Virtual, TypeScript 5, Material UI 7.3), <strong>ASP.NET Core 10.0</strong> (Minimal APIs, .NET 10 LTS, C# 14), EF Core 10, <strong>SQL Server</strong> (MonsterASP.NET Cloud), QuestPDF, ClosedXML, Cloudinary &amp; Sentry. </li>
+    <li> <strong>🏗️ Architecture &amp; Cloud Deploy:</strong> Clean Architecture (7-project solution) with Repository &amp; Unit of Work, Minimal APIs, compiled queries &amp; server-side pagination, Polly resilience (StandardResilienceHandler), MemoryCache pre-warming, TanStack Query optimistic updates, chunk-retry recovery, and full production deployment on <strong>Vercel + Railway (Docker) + Cloud SQL Server</strong>. </li>
+    <li> <strong>⚡ Features:</strong> Multi-asset management, live market data &amp; RSS financial news (Yahoo Finance, CoinGecko, DolarAPI), <strong>Realized vs. Latent P&amp;L</strong>, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, <strong>Global Privacy Mode (Ctrl+H)</strong>, 9 Global Market Clocks, AI/offline Excel &amp; CSV imports, <strong>FinanzAI</strong> (OpenRouter :free rotation + Streamdown SSE + 18-FAQ guide), PDF (embedded SVG) &amp; multi-sheet Excel reports, Chart.js dashboards, and Mobile-First Neon-Dark UX. </li>
+    <li> <strong>🛡️ Security &amp; Observability:</strong> Encrypted <strong>JWE (JSON Web Encryption)</strong> auth with configurable <strong>Session Killer</strong>, BCrypt, Google Identity OAuth 2.0, invisible <strong>reCAPTCHA v3</strong>, Rate Limiting, <strong>Sentry</strong> runtime observability, OWASP Edge headers, and strict Zod schema validation. </li>
+    <li> <strong>🧪 Testing &amp; CI/CD:</strong> <strong>+1,000 automated tests</strong> (<strong>300+</strong> xUnit &amp; Moq tests on .NET 10 Backend with 0 NuGet vulnerabilities + <strong>700+</strong> Frontend tests including Vitest unit tests, MSW integration tests &amp; 21 Playwright E2E flows across 10 specs including mobile responsive audits) and automated <strong>GitHub Actions</strong> CI/CD. </li>
   </ul>
 </div>
 
 
 <p>
   <em>This repository is currently maintained privately.</em>
+  <br><br>
+  &nbsp;•&nbsp; <a href="https://finanzapp-arg.vercel.app" target="_blank">✨ Live App (finanzapp-arg.vercel.app)</a>
 </p>
 
 <hr />
