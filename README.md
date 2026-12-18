@@ -58,7 +58,7 @@
 
 ### 💻 Frontend, Mobile & Desktop
 - **React**, **Astro**, **Next.js**, **Angular**, **Jetpack Compose**, **React Native**, **WinUI 3**, **Blazor WASM**, **Windows Forms**
-- **UI & State:** TanStack Query (v5) & Virtual, Nanostores (Atomic), Zustand, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Chart.js, Streamdown, Sileo
+- **UI & State:** TanStack Query (v5), Nanostores (Atomic), Zustand, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Chart.js, Streamdown, Sileo
 - **Core Strategy:** Islands Architecture (Selective Hydration), Mobile-First, SEO-First
 
 ### 🗄️ Databases & Infrastructure
@@ -259,8 +259,8 @@
 <ul>
   <li>🛠 <strong>Stack:</strong> .NET 10 (LTS), C# 14, <strong>WinUI 3 (Windows App SDK)</strong>, ASP.NET Core 10 Minimal APIs, EF Core 10, <strong>SQLite</strong>, QuestPDF (SVG charts) &amp; ClosedXML.</li>
   <li>🏗 <strong>Architecture:</strong> Strict 8-project Clean Architecture with strict MVVM (CommunityToolkit.Mvvm, 10 native views, ADR-008 UI/Data isolation), Rich Domain Model, Repository + Unit of Work, and persistent offline cache (CotizacionCache &amp; PortafolioSnapshot).</li>
-  <li>⚡ <strong>Financial Engine &amp; Desktop Exclusives:</strong> Weighted-average cost basis (PPP), dedicated <strong>Realized P&amp;L</strong> for partial/full sales, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, 6 live market desks + 8 global exchange schedules, and dual Offline/AI (OpenRouter) Excel/CSV import.</li>
-  <li>🔐 <strong>Windows 11 Native Experience:</strong> Optional <strong>Windows Hello / PIN / CredUI</strong> startup lock, background price alerts with native <strong>Windows 11 Toast notifications</strong>, instant <strong>Ctrl+H Privacy Mode</strong>, and 1-click safe SQLite Backup/Restore (.bak).</li>
+  <li>⚡ <strong>Financial Engine:</strong> Weighted-average cost basis (PPP), dedicated <strong>Realized P&amp;L</strong> for partial/full sales, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, 6 live market desks + 8 global exchange schedules, and dual Offline/AI (OpenRouter) Excel/CSV import.</li>
+  <li>🔐 <strong>Windows 11 Native Experience:</strong> Optional <strong>Windows Hello / PIN / CredUI</strong> startup lock, background price alerts with native <strong>Windows 11 Toast notifications</strong>, instant <strong>Ctrl+H Privacy Mode</strong>, and 1-click safe SQLite Backup/Restore (.db).</li>
   <li>🧪 <strong>Testing &amp; CI/CD:</strong> <strong>208/208 automated unit &amp; integration tests</strong> (xUnit, Moq &amp; SQLite in-memory), 0 NuGet vulnerabilities, and automated <strong>GitHub Actions</strong> CI with coverage reporting.</li>
 </ul>
 
