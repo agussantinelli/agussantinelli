@@ -377,15 +377,15 @@ The first modern Formula 1 statistics platform designed to centralize live race 
 ### 🏀 Promiedos NBA – Advanced Statistics Platform  
 **(Work in progress - Independent personal project)**
 <p>
-  The first modern NBA and FIBA statistics platform fully in Spanish, inspired by the iconic Argentine football site <strong>Promiedos</strong>. It centralizes live scores, standings, advanced performance metrics, and deep basketball history into a fast, mobile-first interface—allowing fans to explore real-time boxscores, franchise records, iconic squads, interactive arena maps, and curated stories.
+  The first modern NBA statistics platform fully in Spanish, inspired by the iconic Argentine football site <strong>Promiedos</strong>. It centralizes live scores in Argentine time, boxscores, an original <strong>MVP Tracker</strong>, dynamic Playoff brackets, and deep NBA &amp; ABA history into a fast, mobile-first interface with interactive arena maps, player trajectories, and curated stories.
 </p>
 
 <ul>
   <li>🛠 <strong>Stack:</strong> SvelteKit 2 + Svelte 5 (Runes, TypeScript), <strong>Bun + Elysia</strong> (TypeBox), <strong>Kysely</strong>, <strong>PostgreSQL</strong> &amp; <strong>Eden Treaty</strong>.</li>
-  <li>🏗 <strong>Architecture:</strong> Decoupled 2-repository ecosystem — File-based SSR routing with SvelteKit load functions and end-to-end type-safe <strong>Eden Treaty</strong> client on the frontend; layered Clean Architecture <strong>Elysia + Bun</strong> REST API with <strong>Kysely</strong> on the backend.</li>
-  <li>⚡ <strong>Core Features:</strong> Real-time scoreboards and standings (with NBA Cup &amp; official broadcast channels), advanced player <strong>Stocks</strong> (STL + BLK) analytics, team rosters/recent results, and live news feed.</li>
-  <li>🏆 <strong>History &amp; Cultural Engine:</strong> Comprehensive NBA &amp; ABA archive covering champions (1947–present + ABA), Finals MVPs, starting lineups, franchise relocations &amp; historical logos, Top 3 club legends, iconic squads, World Cup / Olympics, and curated basketball stories.</li>
-  <li>📊 <strong>Content &amp; Map Engine:</strong> Interactive franchise &amp; arena tabs with geolocation maps, stadium specs, Hall of Fame inductions, retired jerseys, and daily facts in Spanish.</li>
+  <li>🏗 <strong>Architecture:</strong> Decoupled 2-repository ecosystem — Modular <strong>41-component</strong> Svelte 5 SSR/CSR frontend with end-to-end type-safe <strong>Eden Treaty</strong> client; layered Clean Architecture <strong>Elysia + Bun</strong> REST API with <strong>Kysely</strong> (14 migrations), resilient ESPN/RSS providers, and LRU+TTL caching on the backend.</li>
+  <li>⚡ <strong>Core &amp; Analytics Engine:</strong> Real-time scoreboards (with NBA Cup &amp; official broadcast channels), full boxscores, <strong>Stocks</strong> (STL + BLK) leaders, an <strong>MVP Tracker</strong> with 65-game eligibility, and an automatic <strong>Playoff Bracket / Play-In</strong> projection.</li>
+  <li>🏆 <strong>History &amp; Cultural Archive:</strong> Comprehensive NBA &amp; ABA archive covering <strong>89</strong> champions (1947–present + ABA) with full rosters, <strong>25</strong> iconic squads, Top 3 club legends, Hall of Fame, relocations &amp; vintage logos, retired jerseys, and <strong>632</strong> player bios with career trajectories.</li>
+  <li>📊 <strong>Content &amp; Map Engine:</strong> Interactive SVG USA/Ontario &amp; OpenStreetMap arena maps, stadium specs, <strong>22</strong> curated Markdown stories, and <strong>126</strong> daily basketball facts in Spanish.</li>
 </ul>
 
 <p>
