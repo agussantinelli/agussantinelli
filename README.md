@@ -49,39 +49,47 @@
 ## 🛠 Tech stack & skills
 
 ### ⌨️ Languages & Core
+
 - **TypeScript**, **JavaScript**, **Kotlin**, **C#**, **Java**, **SQL**, **HTML**, **CSS**
 
 ### ⚙️ Backend & Architecture
-- **Node.js**, **Fastify**, **Hono**, **Express**, **.NET 10 (ASP.NET Core Minimal APIs)**, **Spring Boot**, **Jakarta EE**
+
+- **Node.js**, **Bun**, **Elysia**, **Fastify**, **Hono**, **Express**, **.NET 10 (ASP.NET Core Minimal APIs)**, **Spring Boot**, **Jakarta EE**
 - **Architecture:** Clean Architecture, Feature-Based Modular Monolith, Layered Design, 7-File Blueprint, REST & GraphQL APIs
-- **Logic & Validation:** Zod (Strict Schema Validation), **JWE** (Encrypted Auth) & JWT (Dual-Token Auth), OpenAPI (Swagger 3.0)
+- **Logic & Validation:** Zod (Strict Schema Validation), **TypeBox**, **JWE** (Encrypted Auth) & JWT (Dual-Token Auth), OpenAPI (Swagger 3.0)
 
 ### 💻 Frontend, Mobile & Desktop
-- **React**, **Astro**, **Next.js**, **Angular**, **Jetpack Compose**, **React Native**, **WinUI 3**, **Blazor WASM**, **Windows Forms**
-- **UI & State:** TanStack Query (v5), Nanostores (Atomic), Zustand, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Chart.js, Streamdown, Sileo
+
+- **React**, **SvelteKit 2**, **Svelte 5 (Runes)**, **Astro**, **Next.js**, **Angular**, **Jetpack Compose**, **React Native**, **WinUI 3**, **Blazor WASM**, **Windows Forms**
+- **UI & State:** TanStack Query (v5), Eden Treaty, Nanostores (Atomic), Zustand, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Chart.js, Streamdown, Sileo
 - **Core Strategy:** Islands Architecture (Selective Hydration), Mobile-First, SEO-First
 
 ### 🗄️ Databases & Infrastructure
+
 - **PostgreSQL**, **MySQL**, **SQL Server**, **SQLite**, **Cloudinary** (Asset Management)
-- **ORM / Tooling:** Prisma, Drizzle ORM, EF Core 10, Hibernate, ADO.NET, QuestPDF, ClosedXML
-- **Testing Ecosystem:** Playwright (E2E), Cypress (E2E), Vitest, React Testing Library, MSW (Semantic Mocking), Faker.js, Karma, Jasmine, xUnit, Moq, JUnit 5, Mockito
-- **DevOps & Cloud:** GitHub Actions (CI/CD), Vercel, Railway, Docker, MonsterASP.NET, pnpm Workspaces, Maven
+- **ORM / Tooling:** **Kysely**, Prisma, Drizzle ORM, EF Core 10, Hibernate, ADO.NET, QuestPDF, ClosedXML
+- **Testing Ecosystem:** Playwright (E2E), Cypress (E2E), Vitest, **Bun Test**, React Testing Library, MSW (Semantic Mocking), Faker.js, Karma, Jasmine, xUnit, Moq, JUnit 5, Mockito
+- **DevOps & Cloud:** GitHub Actions (CI/CD), **Cloudflare Workers**, Vercel, Railway, Docker, MonsterASP.NET, pnpm Workspaces, Maven
 - **Quality & Security:** Sentry(Observability), SonarQube / SonarCloud (Quality Gates), Google OAuth 2.0 & reCAPTCHA v3, Helmet, Rate Limiting
 
 ### 🔄 Methodologies & Practices
+
 - **Software Engineering:** TDD (Test-Driven Development), ATDD (Acceptance Test-Driven Development), BDD (Behavior-Driven Development), Clean Code principles
 - **Agile & Workflows:** Kanban, Semantic Commits, Role Rotation, CI/CD pipelines
 
 ### 👁️ Computer Vision & AI
+
 - **Libraries & Frameworks:** OpenCV, MediaPipe, NumPy, Multi-Object Tracking (Kalman, PyrLK)
 - **Capabilities:** Real-Time Object & Landmark Tracking, 2D/3D Air Canvases, Homography, Touchless HCI
-  
+
 <hr />
 
 ## 🧩 Highlighted projects
 
-### 🧮 FinanzApp – Investment & Asset Management Dashboard   
-**(Independent personal project)**
+### 🧮 FinanzApp – Investment & Asset Management Dashboard
+
+**(Independent personal project — Live in Production)**
+
 <p>
   The definitive wealth dashboard for the Argentine investor. FinanzApp addresses the fragmentation of the local financial market by providing a consolidated, real-time view of assets across cryptocurrencies, local stocks, CEDEARs, and bonds. It solves the complexity of multi-currency valuation (ARS/USD) by applying precise, asset-specific exchange rates (MEP, CCL, Blue), enabling investors to understand their true net worth and portfolio distribution through advanced data visualization.
 </p>
@@ -96,7 +104,6 @@
   </ul>
 </div>
 
-
 <p>
   <em>This repository is currently maintained privately.</em>
   <br><br>
@@ -105,8 +112,10 @@
 
 <hr />
 
-### 🌀 MarketFlex – Adaptive E-commerce & Marketplace Ecosystem  
+### 🌀 MarketFlex – Adaptive E-commerce & Marketplace Ecosystem
+
 **(Independent Personal Project)**
+
 <p>
   The "Flex Factor" defined: A high-performance, polymorphic core designed for total structural metamorphosis. MarketFlex is a modular marketplace architecture engineered to adapt to diametrically opposed business models—from high-density retail and professional services to digital collectibles—without rewriting the core engine. It addresses the fragmentation of modern e-commerce by providing a robust, vendor-agnostic infrastructure that seamlessly amolds its UI, state management, and processing logic to the nature of the product.
 </p>
@@ -125,7 +134,9 @@
 <hr />
 
 ### 🎓 Sysacad Next – University Management System
+
 **(Independent Reengineering)**
+
 <p>
   A high-scale reengineering of the legacy UTN academic portal, developed to <b>eliminate bureaucratic friction</b> for thousands of students. This modern ecosystem transforms the enrollment experience into a high-performance, real-time interface. It manages complex academic rules, prerequisites, and schedules through a frictionless student-centric design, ensuring reliability during peak traffic periods like registration weeks through robust backend orchestration. The system features a <strong>frictionless, student-centric UI</strong> designed for mobile-first responsiveness. It leverages ultra-fast frontend hydration and optimized rendering to provide a seamless experience when managing complex academic rules, prerequisites, and personalized schedules.
 </p>
@@ -145,8 +156,10 @@
 
 <hr />
 
-### 🎫 TicketApp – Event Ticketing Platform  
+### 🎫 TicketApp – Event Ticketing Platform
+
 **(Academic group project – UTN FRRO)**
+
 <p>
   A high-end marketplace for event ticketing, providing a seamless and secure experience for both attendees and organizers. The platform addresses the critical challenge of high-demand sales through a scalable infrastructure that manages real-time seat mapping, dynamic pricing, and secure transactions. It combines a clean user interface with advanced backend logic to ensure that large-scale events can be managed with professional-grade efficiency and zero data loss.
 </p>
@@ -168,7 +181,9 @@
 <hr />
 
 ### 🧬 GitData – GitHub Profile Analytics & SVG Engine
+
 **(Independent API & Interactive Widgets Ecosystem)**
+
 <p>
   A powerful analytical engine that goes beyond simple statistics, acting as the ultimate tool to extract a developer's true <strong>"Technical DNA"</strong> from GitHub. It processes deep contribution history using an advanced mathematical inference engine to reveal specialization patterns, coding habits (like Code-Life Balance and time-of-day activity), and project quality. The platform features an impeccable Showcase of 13 interactive "Super Mini Layouts" ready to be embedded anywhere, and dynamically generates pixel-perfect SVG widgets via its backend API.
 </p>
@@ -188,8 +203,10 @@
 
 <hr />
 
-### 🖐️ Actions By Signs – Real-Time Computer Vision & Touchless Control Engine  
+### 🖐️ Actions By Signs – Real-Time Computer Vision & Touchless Control Engine
+
 **(Independent Personal Project)**
+
 <p>
   A real-time Computer Vision and Human-Computer Interaction engine built to turn standard webcams into touchless desktop interfaces. <b>Actions By Signs</b> combines classical geometric image processing with neural landmark models to detect hands, facial landmarks, blinks, posture, and shapes—powering interactive 2D/3D air canvases, hands-free screen control, and background-optimized system automation.
 </p>
@@ -208,8 +225,10 @@
 
 <hr />
 
-### 📊 Data By Frames – Real-Time Multi-Domain Computer Vision & Analytics Engine  
+### 📊 Data By Frames – Real-Time Multi-Domain Computer Vision & Analytics Engine
+
 **(Independent Personal Project)**
+
 <p>
   A real-time Computer Vision and video analytics engine built as the open-scene sibling to <b>Actions By Signs</b> to run neural inference and multi-object tracking on everyday hardware at fluid 1.0x playback. <b>Data By Frames</b> combines an asynchronous detector pipeline, 2D Kalman tracking, and sequential PyrLK optical flow across live screen capture, local MP4s, and RTSP streams—powering specialized domain engines for sports broadcasts, urban traffic, and retail stores.
 </p>
@@ -230,8 +249,10 @@
 
 <hr />
 
-### 🎮 BuyJugador – Gaming Inventory & Sales System  
+### 🎮 BuyJugador – Gaming Inventory & Sales System
+
 **(Academic group project – UTN FRRO)**
+
 <p>
   A high-efficiency management system tailored for the gaming and electronic retail sector. This multi-client ecosystem features a robust architecture designed to synchronize inventory, sales, and administrative tasks across different platforms. By unifying business logic between Web and Desktop interfaces, it provides a seamless management experience that optimizes stock accuracy and accelerates the sales cycle for high-volume retailers.
 </p>
@@ -250,8 +271,10 @@
 
 <hr />
 
-### 💳 FinanzApp Desktop – Zero-Knowledge Wealth & Investment Manager  
+### 💳 FinanzApp Desktop – Zero-Knowledge Wealth & Investment Manager
+
 **(Independent personal project)**
+
 <p>
   A high-performance, <strong>100% offline-first</strong> native Windows 11 evolution of the FinanzApp ecosystem, engineered for individual investors who demand mathematical precision and complete data sovereignty. Built on a <strong>Zero-Knowledge local SQLite</strong> core, it consolidates multi-currency portfolios (Argentine &amp; US Stocks, CEDEARs, Crypto, Bonds) with live dual ARS/USD valuation, separate latent vs. realized P&amp;L tracking, implicit CEDEAR CCL parity, executive PDF/Excel reporting, and native Windows 11 integrations—without ever sending portfolio data to external servers.
 </p>
@@ -270,8 +293,10 @@
 
 <hr />
 
-### 💰 ImpulsaMe – Java Crowdfunding Platform  
+### 💰 ImpulsaMe – Java Crowdfunding Platform
+
 **(Academic group project – UTN FRRO)**
+
 <p>
   A secure community-driven crowdfunding platform designed to empower innovative ideas through transparent social funding. ImpulsaMe provides a professional-grade ecosystem where entrepreneurs can pitch projects and receive contributions from a managed community. The platform focuses on trust and security, implementing a rigorous moderation workflow and role-based access control to protect both project creators and donors throughout the funding lifecycle.
 </p>
@@ -291,7 +316,9 @@
 <hr />
 
 ### 🎮 Ahorcado – Applied TDD & Clean Architecture
+
 **(Academic group project – UTN FRRO)**
+
 <p>
   A modern, interactive, and reactive version of the classic Hangman game, conceived as an integrative university project to showcase rigorous software engineering practices. While the application itself is simple, it was built as a practical implementation of <strong>Double Loop TDD (Test-Driven Development)</strong>, Behavior-Driven Development (BDD), and Clean Architecture, ensuring that every line of code satisfies a real user need and is fully testable in memory.
 </p>
@@ -311,7 +338,8 @@
 
 <hr />
 
-### 🚗 EstacionAR – Smart Parking Ecosystem  
+### 🚗 EstacionAR – Smart Parking Ecosystem
+
 **(Work in progress - Independent group project)**
 
 <p>
@@ -332,8 +360,10 @@
 
 <hr />
 
-### 🎓 GradeSync Desktop – Personal Academic Management System  
+### 🎓 GradeSync Desktop – Personal Academic Management System
+
 **(Work in progress - Independent personal project)**
+
 <p>
   A high-end academic management tool engineered with .NET MAUI to empower students with precise control over their educational journey. GradeSync automates complex grade calculations and performance tracking, transforming academic data into intuitive visual insights. By leveraging a modern mobile interface and robust local persistence, it provides students with a seamless, reliable platform to monitor their GPA and academic progress in real-time.
 </p>
@@ -352,8 +382,8 @@
 
 <hr />
 
-
 ### 🏎️ VUELTA F1NAL – Advanced Racing Analytics Platform
+
 **(Work in progress - Independent personal project)**
 
 <p>
@@ -374,27 +404,29 @@ The first modern Formula 1 statistics platform designed to centralize live race 
 
 ---
 
-### 🏀 Promiedos NBA – Advanced Statistics Platform  
-**(Work in progress - Independent personal project)**
+### 🏀 Promiedos NBA – Multi-League Basketball & Analytics Platform
+
+**(Independent personal project — Live in Production)**
+
 <p>
-  The first modern NBA statistics platform fully in Spanish, inspired by the iconic Argentine football site <strong>Promiedos</strong>. It centralizes live scores in Argentine time, boxscores, an original <strong>MVP Tracker</strong>, dynamic Playoff brackets, and deep NBA &amp; ABA history into a fast, mobile-first interface with interactive arena maps, player trajectories, and curated stories.
+  The first modern NBA, FIBA, and Argentine basketball statistics platform fully in Spanish, inspired by the iconic Argentine football site <strong>Promiedos</strong>. It centralizes live scores in Argentine time, boxscores, an original <strong>MVP Tracker</strong>, dynamic Playoff brackets, an interactive <strong>Bracket Challenge</strong> with native PNG/PDF export, full <strong>FIBA World Cup &amp; Olympic Games</strong> archives, live <strong>Argentine LNB</strong> coverage, and deep NBA &amp; ABA history into a fast, mobile-first interface.
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> SvelteKit 2 + Svelte 5 (Runes, TypeScript), <strong>Bun + Elysia</strong> (TypeBox), <strong>Kysely</strong>, <strong>PostgreSQL</strong> &amp; <strong>Eden Treaty</strong>.</li>
-  <li>🏗 <strong>Architecture:</strong> Decoupled 2-repository ecosystem — Modular <strong>41-component</strong> Svelte 5 SSR/CSR frontend with end-to-end type-safe <strong>Eden Treaty</strong> client; layered Clean Architecture <strong>Elysia + Bun</strong> REST API with <strong>Kysely</strong> (14 migrations), resilient ESPN/RSS providers, and LRU+TTL caching on the backend.</li>
-  <li>⚡ <strong>Core &amp; Analytics Engine:</strong> Real-time scoreboards (with NBA Cup &amp; official broadcast channels), full boxscores, <strong>Stocks</strong> (STL + BLK) leaders, an <strong>MVP Tracker</strong> with 65-game eligibility, and an automatic <strong>Playoff Bracket / Play-In</strong> projection.</li>
-  <li>🏆 <strong>History &amp; Cultural Archive:</strong> Comprehensive NBA &amp; ABA archive covering <strong>89</strong> champions (1947–present + ABA) with full rosters, <strong>25</strong> iconic squads, Top 3 club legends, Hall of Fame, relocations &amp; vintage logos, retired jerseys, and <strong>632</strong> player bios with career trajectories.</li>
-  <li>📊 <strong>Content &amp; Map Engine:</strong> Interactive SVG USA/Ontario &amp; OpenStreetMap arena maps, stadium specs, <strong>22</strong> curated Markdown stories, and <strong>126</strong> daily basketball facts in Spanish.</li>
+  <li>🛠 <strong>Stack:</strong> SvelteKit 2 + Svelte 5 (Runes, TypeScript), <strong>Bun + Elysia</strong> (TypeBox), <strong>Kysely</strong>, <strong>PostgreSQL</strong>, <strong>Eden Treaty</strong>, <strong>Sentry</strong>, <strong>Cloudflare Workers</strong> &amp; <strong>Railway</strong>.</li>
+  <li>🏗 <strong>Architecture &amp; Cloud Deploy:</strong> Decoupled 2-repository ecosystem — Modular <strong>58-component</strong> Svelte 5 SSR/CSR frontend deployed on <strong>Cloudflare Workers</strong> with end-to-end type-safe <strong>Eden Treaty</strong> client and native <strong>Canvas 2D</strong> PNG/PDF exporter; layered Clean Architecture <strong>Elysia + Bun</strong> REST API on <strong>Railway</strong> with <strong>Kysely</strong> (20 migrations), resilient ESPN, 365Scores &amp; RSS providers, and LRU+TTL caching.</li>
+  <li>⚡ <strong>Core, Bracket Challenge &amp; Multi-League:</strong> Real-time NBA &amp; <strong>LNB Argentina</strong> scoreboards, full boxscores, <strong>Stocks</strong> (STL + BLK) leaders, an <strong>MVP Tracker</strong> with 65-game eligibility &amp; CSV/JSON export, automatic <strong>Playoff Bracket / Play-In</strong> projection, interactive <strong>Bracket Challenge</strong> (#1-#10 seed reordering + PNG/PDF export), and <strong>FIBA Americas Qualifiers</strong>.</li>
+  <li>🏆 <strong>History &amp; International Archive:</strong> Complete NBA &amp; ABA archive covering <strong>89</strong> champions and Playoff brackets (1947-2026 + ABA), <strong>25</strong> iconic squads, Top 3 club legends, <strong>632</strong> player bios, <strong>41</strong> LNB titles (1985-2026), plus <strong>19 FIBA World Cups</strong> (1950-2023) and <strong>21 Olympic Games</strong> (1936-2024) with medal tables and special stories.</li>
+  <li>🧪 <strong>Testing, Security &amp; Maps:</strong> Interactive SVG USA/Ontario &amp; OpenStreetMap arena maps, <strong>24</strong> curated stories, OWASP/CSP headers, rate limiting, and <strong>+200 automated unit &amp; integration tests</strong> (Bun Test on BackEnd + Vitest on FrontEnd) alongside <strong>+20 Playwright E2E tests</strong> across mobile &amp; desktop.</li>
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/Promiedos-NBA-FrontEnd" target="_blank">🔗 Promiedos NBA – FrontEnd</a>   •
-  <a href="https://github.com/agussantinelli/Promiedos-NBA-BackEnd" target="_blank">🔗 Promiedos NBA – BackEnd</a>
+  <em>These repositories are currently maintained privately.</em>
+  <br><br>
+  &nbsp;•&nbsp; <a href="https://promiedos-nba.en-vivo.workers.dev" target="_blank">✨ Live App (promiedos-nba.en-vivo.workers.dev)</a>
 </p>
 
 <hr />
-
 
 ## 📊 Technical DNA & Analytics
 
