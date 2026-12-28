@@ -110,7 +110,31 @@
   &nbsp;•&nbsp; <a href="https://finanzapp-arg.vercel.app" target="_blank">✨ Live App (finanzapp-arg.vercel.app)</a>
 </p>
 
-<hr />
+---
+
+### 🏀 Promiedos NBA – Multi-League Basketball & Analytics Platform
+
+**(Independent personal project — Live in Production)**
+
+<p>
+  The first modern NBA, FIBA, and Argentine basketball statistics platform fully in Spanish, inspired by the iconic Argentine football site <strong>Promiedos</strong>. It centralizes live scores in Argentine time, boxscores, an original <strong>MVP Tracker</strong>, dynamic Playoff brackets, an interactive <strong>Bracket Challenge</strong> with native PNG/PDF export, full <strong>FIBA World Cup &amp; Olympic Games</strong> archives, live <strong>Argentine LNB</strong> coverage, and deep NBA &amp; ABA history into a fast, mobile-first interface.
+</p>
+
+<ul>
+  <li>🛠 <strong>Stack:</strong> SvelteKit 2 + Svelte 5 (Runes, TypeScript), <strong>Bun + Elysia</strong> (TypeBox), <strong>Kysely</strong>, <strong>PostgreSQL</strong>, <strong>Eden Treaty</strong>, <strong>Sentry</strong>, <strong>Cloudflare Workers</strong> &amp; <strong>Railway</strong>.</li>
+  <li>🏗 <strong>Architecture &amp; Cloud Deploy:</strong> Decoupled 2-repository ecosystem — Modular <strong>58-component</strong> Svelte 5 SSR/CSR frontend deployed on <strong>Cloudflare Workers</strong> with end-to-end type-safe <strong>Eden Treaty</strong> client and native <strong>Canvas 2D</strong> PNG/PDF exporter; layered Clean Architecture <strong>Elysia + Bun</strong> REST API on <strong>Railway</strong> with <strong>Kysely</strong> (20 migrations), resilient ESPN, 365Scores &amp; RSS providers, and LRU+TTL caching.</li>
+  <li>⚡ <strong>Core, Bracket Challenge &amp; Multi-League:</strong> Real-time NBA &amp; <strong>LNB Argentina</strong> scoreboards, full boxscores, <strong>Stocks</strong> (STL + BLK) leaders, an <strong>MVP Tracker</strong> with 65-game eligibility &amp; CSV/JSON export, automatic <strong>Playoff Bracket / Play-In</strong> projection, interactive <strong>Bracket Challenge</strong> (#1-#10 seed reordering + PNG/PDF export), and <strong>FIBA Americas Qualifiers</strong>.</li>
+  <li>🏆 <strong>History &amp; International Archive:</strong> Complete NBA &amp; ABA archive covering <strong>89</strong> champions and Playoff brackets (1947-2026 + ABA), <strong>25</strong> iconic squads, Top 3 club legends, <strong>632</strong> player bios, <strong>41</strong> LNB titles (1985-2026), plus <strong>19 FIBA World Cups</strong> (1950-2023) and <strong>21 Olympic Games</strong> (1936-2024) with medal tables and special stories.</li>
+  <li>🧪 <strong>Testing, Security &amp; Maps:</strong> Interactive SVG USA/Ontario &amp; OpenStreetMap arena maps, <strong>24</strong> curated stories, OWASP/CSP headers, rate limiting, and <strong>+200 automated unit &amp; integration tests</strong> (Bun Test on BackEnd + Vitest on FrontEnd) alongside <strong>+20 Playwright E2E tests</strong> across mobile &amp; desktop.</li>
+</ul>
+
+<p>
+  <em>These repositories are currently maintained privately.</em>
+  <br><br>
+  &nbsp;•&nbsp; <a href="https://promiedos-nba.en-vivo.workers.dev" target="_blank">✨ Live App (promiedos-nba.en-vivo.workers.dev)</a>
+</p>
+
+---
 
 ### 🌀 MarketFlex – Adaptive E-commerce & Marketplace Ecosystem
 
@@ -403,30 +427,6 @@ The first modern Formula 1 statistics platform designed to centralize live race 
 </p>
 
 ---
-
-### 🏀 Promiedos NBA – Multi-League Basketball & Analytics Platform
-
-**(Independent personal project — Live in Production)**
-
-<p>
-  The first modern NBA, FIBA, and Argentine basketball statistics platform fully in Spanish, inspired by the iconic Argentine football site <strong>Promiedos</strong>. It centralizes live scores in Argentine time, boxscores, an original <strong>MVP Tracker</strong>, dynamic Playoff brackets, an interactive <strong>Bracket Challenge</strong> with native PNG/PDF export, full <strong>FIBA World Cup &amp; Olympic Games</strong> archives, live <strong>Argentine LNB</strong> coverage, and deep NBA &amp; ABA history into a fast, mobile-first interface.
-</p>
-
-<ul>
-  <li>🛠 <strong>Stack:</strong> SvelteKit 2 + Svelte 5 (Runes, TypeScript), <strong>Bun + Elysia</strong> (TypeBox), <strong>Kysely</strong>, <strong>PostgreSQL</strong>, <strong>Eden Treaty</strong>, <strong>Sentry</strong>, <strong>Cloudflare Workers</strong> &amp; <strong>Railway</strong>.</li>
-  <li>🏗 <strong>Architecture &amp; Cloud Deploy:</strong> Decoupled 2-repository ecosystem — Modular <strong>58-component</strong> Svelte 5 SSR/CSR frontend deployed on <strong>Cloudflare Workers</strong> with end-to-end type-safe <strong>Eden Treaty</strong> client and native <strong>Canvas 2D</strong> PNG/PDF exporter; layered Clean Architecture <strong>Elysia + Bun</strong> REST API on <strong>Railway</strong> with <strong>Kysely</strong> (20 migrations), resilient ESPN, 365Scores &amp; RSS providers, and LRU+TTL caching.</li>
-  <li>⚡ <strong>Core, Bracket Challenge &amp; Multi-League:</strong> Real-time NBA &amp; <strong>LNB Argentina</strong> scoreboards, full boxscores, <strong>Stocks</strong> (STL + BLK) leaders, an <strong>MVP Tracker</strong> with 65-game eligibility &amp; CSV/JSON export, automatic <strong>Playoff Bracket / Play-In</strong> projection, interactive <strong>Bracket Challenge</strong> (#1-#10 seed reordering + PNG/PDF export), and <strong>FIBA Americas Qualifiers</strong>.</li>
-  <li>🏆 <strong>History &amp; International Archive:</strong> Complete NBA &amp; ABA archive covering <strong>89</strong> champions and Playoff brackets (1947-2026 + ABA), <strong>25</strong> iconic squads, Top 3 club legends, <strong>632</strong> player bios, <strong>41</strong> LNB titles (1985-2026), plus <strong>19 FIBA World Cups</strong> (1950-2023) and <strong>21 Olympic Games</strong> (1936-2024) with medal tables and special stories.</li>
-  <li>🧪 <strong>Testing, Security &amp; Maps:</strong> Interactive SVG USA/Ontario &amp; OpenStreetMap arena maps, <strong>24</strong> curated stories, OWASP/CSP headers, rate limiting, and <strong>+200 automated unit &amp; integration tests</strong> (Bun Test on BackEnd + Vitest on FrontEnd) alongside <strong>+20 Playwright E2E tests</strong> across mobile &amp; desktop.</li>
-</ul>
-
-<p>
-  <em>These repositories are currently maintained privately.</em>
-  <br><br>
-  &nbsp;•&nbsp; <a href="https://promiedos-nba.en-vivo.workers.dev" target="_blank">✨ Live App (promiedos-nba.en-vivo.workers.dev)</a>
-</p>
-
-<hr />
 
 ## 📊 Technical DNA & Analytics
 
