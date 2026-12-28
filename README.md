@@ -86,7 +86,7 @@
 
 ## 🧩 Highlighted projects
 
-### 🧮 FinanzApp – Investment & Asset Management Dashboard
+### 💹 FinanzApp – Investment & Asset Management Dashboard
 
 **(Independent personal project — Live in Production)**
 
