@@ -98,9 +98,7 @@
 </div>
 
 <p>
-  <em>This repository is currently maintained privately.</em>
-  <br><br>
-  <a href="https://finanzapp-arg.vercel.app" target="_blank">✨ Live App (finanzapp-arg.vercel.app)</a>
+  🔒 <em>Private repository</em> &nbsp;|&nbsp; <a href="https://finanzapp-arg.vercel.app" target="_blank">✨ Live App (finanzapp-arg.vercel.app)</a>
 </p>
 
 <hr />
@@ -122,9 +120,7 @@
 </ul>
 
 <p>
-  <em>These repositories are currently maintained privately.</em>
-  <br><br>
-  <a href="https://promiedos-nba.en-vivo.workers.dev" target="_blank">✨ Live App (promiedos-nba.en-vivo.workers.dev)</a>
+  🔒 <em>Private repositories</em> &nbsp;|&nbsp; <a href="https://promiedos-nba.en-vivo.workers.dev" target="_blank">✨ Live App (promiedos-nba.en-vivo.workers.dev)</a>
 </p>
 
 <hr />
@@ -146,7 +142,7 @@
 </ul>
 
 <p>
-  <em>This repository is currently maintained privately.</em>
+  🔒 <em>Private repositories</em>
 </p>
 
 <hr />
@@ -168,8 +164,8 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/Sysacad-Next-FrontEnd" target="_blank">🔗 Sysacad Next - FrontEnd</a>   •
-  <a href="https://github.com/agussantinelli/Sysacad-Next-Backend" target="_blank"> 🔗 Sysacad Next - BackEnd</a>
+  <a href="https://github.com/agussantinelli/Sysacad-Next-FrontEnd" target="_blank">🔗 Sysacad Next - FrontEnd</a> &nbsp;|&nbsp;
+  <a href="https://github.com/agussantinelli/Sysacad-Next-Backend" target="_blank">🔗 Sysacad Next - BackEnd</a>
 </p>
 
 <hr />
@@ -191,8 +187,8 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/TicketApp-FrontEnd" target="_blank">🔗 TicketApp - FrontEnd</a>   •
-  <a href="https://github.com/agussantinelli/TicketApp-BackEnd" target="_blank">🔗 TicketApp - BackEnd</a>   •
+  <a href="https://github.com/agussantinelli/TicketApp-FrontEnd" target="_blank">🔗 TicketApp - FrontEnd</a> &nbsp;|&nbsp;
+  <a href="https://github.com/agussantinelli/TicketApp-BackEnd" target="_blank">🔗 TicketApp - BackEnd</a> &nbsp;|&nbsp;
   <a href="https://github.com/agussantinelli/TicketApp-Documentacion" target="_blank">🔗 TicketApp - Root Repo</a>
 </p>
 
@@ -215,7 +211,7 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/BuyJugador" target="_blank">🔗 BuyJugador - Main repository</a>
+  <a href="https://github.com/agussantinelli/BuyJugador" target="_blank">🔗 BuyJugador - Main Repository</a>
 </p>
 
 <hr />
@@ -237,7 +233,7 @@
 </ul>
 
 <p>
-  <em>This repository is currently maintained privately.</em>
+  🔒 <em>Private repository</em>
 </p>
 
 <hr />
@@ -259,9 +255,7 @@
 </ul>
 
 <p>
-  <em>This repository is currently maintained privately.</em>
-  <br><br>
-  <a href="https://agussantinelli.github.io/Actions-By-Signs-Showcase/" target="_blank">✨ Live Showcase</a>
+  🔒 <em>Private repository</em> &nbsp;|&nbsp; <a href="https://agussantinelli.github.io/Actions-By-Signs-Showcase/" target="_blank">✨ Live Showcase</a>
 </p>
 
 <hr />
@@ -283,9 +277,7 @@
 </ul>
 
 <p>
-  <em>This repository is currently maintained privately.</em> 
-  <br><br>    
-  <a href="https://agussantinelli.github.io/Data-By-Frames-Showcase/" target="_blank">✨ Live Showcase</a>
+  🔒 <em>Private repository</em> &nbsp;|&nbsp; <a href="https://agussantinelli.github.io/Data-By-Frames-Showcase/" target="_blank">✨ Live Showcase</a>
 </p>
 
 <hr />
@@ -307,7 +299,7 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/ImpulsaMe-Java" target="_blank">🔗 ImpulsaMe - Java Platform</a>
+  <a href="https://github.com/agussantinelli/ImpulsaMe-Java" target="_blank">🔗 ImpulsaMe - Main Repository</a>
 </p>
 
 <hr />
@@ -329,7 +321,7 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/GitData" target="_blank">🔗 GitData - Main Repository</a>   •
+  <a href="https://github.com/agussantinelli/GitData" target="_blank">🔗 GitData - Main Repository</a> &nbsp;|&nbsp;
   <a href="https://git-data-web.vercel.app" target="_blank">✨ Live Showcase</a>
 </p>
 
@@ -354,7 +346,7 @@
 </ul>
 
 <p>
-  <em>These repositories are currently maintained privately.</em>
+  🔒 <em>Private repositories</em>
 </p>
 
 <hr />
@@ -376,7 +368,7 @@ The first modern Formula 1 statistics platform designed to centralize live race 
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/VUELTA-F1NAL" target="_blank">🔗 VUELTA F1NAL</a>
+  <a href="https://github.com/agussantinelli/VUELTA-F1NAL" target="_blank">🔗 VUELTA F1NAL - Main Repository</a>
 </p>
 
 <hr />
