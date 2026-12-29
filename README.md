@@ -30,19 +30,12 @@
 - 🧠 I specialize in building **high-performance systems** using **Clean Architecture**. My goal is to transform complex business requirements into scalable, mission-critical software.
 - ⚖️ **Licensing & Intellectual Property:** I apply strategic licensing to my work. My academic and community tools are shared under **GNU GPLv3** to ensure they remain open, while my proprietary architectures are protected by **Strict Copyright** (Most critical and mission-critical repositories are maintained as **Private**).
 - 💬 Comfortable navigating the full stack from **TypeScript** (SvelteKit, React, Angular, Astro) and **Kotlin / React Native** to **.NET 10**, **Bun (Elysia)**, **Java (Spring Boot)**, **Node.js**, and **Python**.
-- 🚀 **Strategic focus areas:**
-  - 💹 **FinTech & Wealth Management:** Architecting the **FinanzApp** ecosystem (Web & Desktop) to resolve market fragmentation through real-time multi-currency consolidation and asset transparency.
-  - 🎓 **Academic Infrastructure:** Re-engineering university management systems into high-scale, student-centric platforms designed to eliminate bureaucratic friction with **Sysacad Next**.
-  - 🚗 **Urban Mobility & Geolocation:** Developing scalable, low-latency parking ecosystems that synchronize city infrastructure with real-time driver telemetry via **EstacionAR**.
-  - 🎫 **Event Ticketing & High-Demand Sales:** Crafting robust transactional engines capable of handling high-concurrency ticketing flows and secure payment processing with **TicketApp**.
-  - 🌀 **Polymorphic E-commerce:** Engineering the **MarketFlex** core - a metamorphic architecture designed for structural adaptation across any commercial model (Physical, Services, or Digital).
-  - 🛒 **Retail & Enterprise Inventory:** Ensuring stock integrity through high-precision synchronization and multi-platform management for retail leaders with **BuyJugador** and **ImpulsaMe**.
-  - 🏀 **Sports Analytics & Live Data:** Engineered **Promiedos NBA**, a live-in-production platform unifying real-time NBA & Argentine LNB tracking, Bracket Challenge, FIBA World Cup, Olympics, and 80 years of basketball history.
-  - 🏎️ **Predictive Motorsport Data:** Synchronizing decades of historical racing records with real-time telemetry to power high-fidelity outcome prediction engines in **VUELTA F1NAL**.
-  - 📝 **Student Productivity Ecosystems:** Streamlining academic life through automated performance tracking and data-driven insights with the **GradeSync** ecosystem.
-  - 🧬 **Developer Intelligence Analytics:** Extracting the true "Technical DNA" from GitHub profiles using a mathematical inference engine to generate interactive widgets and dynamic SVG dashboards with **GitData**.
-  - 🖐️ **Touchless HCI & Gesture AI:** Engineering **Actions By Signs**, a real-time human-computer interaction engine combining OpenCV and MediaPipe landmarks to translate hands, gaze, posture, and geometry into system actions.
-  - 📊 **Real-Time Video Analytics & Vision AI:** Engineering **Data By Frames**, a decoupled multi-object tracking engine (YOLOv8 ONNX, 2D Kalman, PyrLK optical flow) extracting live telemetry from broadcast sports, urban traffic, and retail spaces.
+- 🚀 **Core engineering focus:**
+  - 🌍 **Live in Production:** Operating end-to-end production platforms serving real users with resilient cloud/edge infrastructure (**FinanzApp** at `finanzapp-arg.vercel.app` & **Promiedos NBA** at `promiedos-nba.en-vivo.workers.dev`).
+  - 🌐 **Full-Stack Web Architectures:** Designing scalable web ecosystems with Clean Architecture, type-safe APIs, and modular domain boundaries (**MarketFlex**, **TicketApp**, **Sysacad Next**).
+  - 📱 **Native Mobile & Desktop Systems:** Building high-performance native Android and Windows desktop applications with offline-first persistence, hardware integrations, and strict MVVM/layered separation (**EstacionAR**, **FinanzApp Desktop**, **BuyJugador**, **GradeSync**).
+  - 📊 **Live Telemetry & Data Engines:** Turning real-time sports feeds, decades of historical archives, and developer commit telemetry into fast analytical dashboards and dynamic SVG/PDF exports (**Promiedos NBA**, **VUELTA F1NAL**, **GitData**).
+  - 👁️ **Computer Vision & Applied AI:** Engineering decoupled video analytics, multi-object tracking, and touchless HCI pipelines using OpenCV, YOLOv8, and MediaPipe (**Data By Frames**, **Actions By Signs**).
 
 <hr />
 
