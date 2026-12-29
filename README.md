@@ -79,9 +79,9 @@
 
 ## 🧩 Highlighted projects
 
-### 💹 FinanzApp – Investment & Asset Management Dashboard
+### 💹 FinanzApp - Investment & Asset Management Dashboard
 
-**(Independent personal project — Live in Production)**
+**(Independent personal project - Live in Production)**
 
 <p>
   The definitive wealth dashboard for the Argentine investor. FinanzApp addresses the fragmentation of the local financial market by providing a consolidated, real-time view of assets across cryptocurrencies, local stocks, CEDEARs, and bonds. It solves the complexity of multi-currency valuation (ARS/USD) by applying precise, asset-specific exchange rates (MEP, CCL, Blue), enabling investors to understand their true net worth and portfolio distribution through advanced data visualization.
@@ -105,9 +105,9 @@
 
 <hr />
 
-### 🏀 Promiedos NBA – Multi-League Basketball & Analytics Platform
+### 🏀 Promiedos NBA - Multi-League Basketball & Analytics Platform
 
-**(Independent personal project — Live in Production)**
+**(Independent personal project - Live in Production)**
 
 <p>
   The first modern NBA, FIBA, and Argentine basketball statistics platform fully in Spanish, inspired by the iconic Argentine football site <strong>Promiedos</strong>. It centralizes live scores in Argentine time, boxscores, an original <strong>MVP Tracker</strong>, dynamic Playoff brackets, an interactive <strong>Bracket Challenge</strong> with native PNG/PDF export, full <strong>FIBA World Cup &amp; Olympic Games</strong> archives, live <strong>Argentine LNB</strong> coverage, and deep NBA &amp; ABA history into a fast, mobile-first interface.
@@ -115,7 +115,7 @@
 
 <ul>
   <li>🛠 <strong>Stack:</strong> SvelteKit 2 + Svelte 5 (Runes, TypeScript), <strong>Bun + Elysia</strong> (TypeBox), <strong>Kysely</strong>, <strong>PostgreSQL</strong>, <strong>Eden Treaty</strong>, <strong>Sentry</strong>, <strong>Cloudflare Workers</strong> &amp; <strong>Railway</strong>.</li>
-  <li>🏗 <strong>Architecture &amp; Cloud Deploy:</strong> Decoupled 2-repository ecosystem — Modular <strong>58-component</strong> Svelte 5 SSR/CSR frontend deployed on <strong>Cloudflare Workers</strong> with end-to-end type-safe <code>Eden Treaty</code> client and native <code>Canvas 2D</code> PNG/PDF exporter; layered Clean Architecture <strong>Elysia + Bun</strong> REST API on <strong>Railway</strong> with <code>Kysely</code> (20 migrations), resilient ESPN, 365Scores &amp; RSS providers, and <code>LRU+TTL</code> caching.</li>
+  <li>🏗 <strong>Architecture &amp; Cloud Deploy:</strong> Decoupled 2-repository ecosystem - Modular <strong>58-component</strong> Svelte 5 SSR/CSR frontend deployed on <strong>Cloudflare Workers</strong> with end-to-end type-safe <code>Eden Treaty</code> client and native <code>Canvas 2D</code> PNG/PDF exporter; layered Clean Architecture <strong>Elysia + Bun</strong> REST API on <strong>Railway</strong> with <code>Kysely</code> (20 migrations), resilient ESPN, 365Scores &amp; RSS providers, and <code>LRU+TTL</code> caching.</li>
   <li>⚡ <strong>Core, Bracket Challenge &amp; Multi-League:</strong> Real-time NBA &amp; <strong>LNB Argentina</strong> scoreboards, full boxscores, <strong>Stocks</strong> (STL + BLK) leaders, an <strong>MVP Tracker</strong> with 65-game eligibility &amp; CSV/JSON export, automatic <strong>Playoff Bracket / Play-In</strong> projection, interactive <strong>Bracket Challenge</strong> (#1-#10 seed reordering + PNG/PDF export), and <strong>FIBA Americas Qualifiers</strong>.</li>
   <li>🏆 <strong>History &amp; International Archive:</strong> Complete NBA &amp; ABA archive covering <strong>89</strong> champions and Playoff brackets (1947-2026 + ABA), <strong>25</strong> iconic squads, Top 3 club legends, <strong>632</strong> player bios, <strong>41</strong> LNB titles (1985-2026), plus <strong>19 FIBA World Cups</strong> (1950-2023) and <strong>21 Olympic Games</strong> (1936-2024) with medal tables and special stories.</li>
   <li>🧪 <strong>Testing, Security &amp; Monetization:</strong> Interactive SVG USA/Ontario &amp; OpenStreetMap arena maps, <strong>24</strong> curated stories, OWASP/CSP headers, rate limiting, non-invasive <strong>Mercado Libre Affiliates</strong> monetization (0 CLS), and <strong>+200 automated unit &amp; integration tests</strong> (Bun Test on BackEnd + Vitest on FrontEnd) alongside <strong>+20 Playwright E2E tests</strong> across mobile &amp; desktop.</li>
@@ -129,12 +129,12 @@
 
 <hr />
 
-### 🌀 MarketFlex – Adaptive E-commerce & Marketplace Ecosystem
+### 🌀 MarketFlex - Adaptive E-commerce & Marketplace Ecosystem
 
 **(Independent Personal Project)**
 
 <p>
-  The "Flex Factor" defined: A high-performance, polymorphic core designed for total structural metamorphosis. MarketFlex is a modular marketplace architecture engineered to adapt to diametrically opposed business models—from high-density retail and professional services to digital collectibles—without rewriting the core engine. It addresses the fragmentation of modern e-commerce by providing a robust, vendor-agnostic infrastructure that seamlessly amolds its UI, state management, and processing logic to the nature of the product.
+  The "Flex Factor" defined: A high-performance, polymorphic core designed for total structural metamorphosis. MarketFlex is a modular marketplace architecture engineered to adapt to diametrically opposed business models - from high-density retail and professional services to digital collectibles - without rewriting the core engine. It addresses the fragmentation of modern e-commerce by providing a robust, vendor-agnostic infrastructure that seamlessly amolds its UI, state management, and processing logic to the nature of the product.
 </p>
 
 <ul>
@@ -151,7 +151,7 @@
 
 <hr />
 
-### 🎓 Sysacad Next – University Management System
+### 🎓 Sysacad Next - University Management System
 
 **(Independent Reengineering)**
 
@@ -168,15 +168,15 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/Sysacad-Next-FrontEnd" target="_blank">🔗 Sysacad Next – FrontEnd</a>   •
-  <a href="https://github.com/agussantinelli/Sysacad-Next-Backend" target="_blank"> 🔗 Sysacad Next – BackEnd</a>
+  <a href="https://github.com/agussantinelli/Sysacad-Next-FrontEnd" target="_blank">🔗 Sysacad Next - FrontEnd</a>   •
+  <a href="https://github.com/agussantinelli/Sysacad-Next-Backend" target="_blank"> 🔗 Sysacad Next - BackEnd</a>
 </p>
 
 <hr />
 
-### 🎫 TicketApp – Event Ticketing Platform
+### 🎫 TicketApp - Event Ticketing Platform
 
-**(Academic group project – UTN FRRO)**
+**(Academic group project - UTN FRRO)**
 
 <p>
   A high-end marketplace for event ticketing, providing a seamless and secure experience for both attendees and organizers. The platform addresses the critical challenge of high-demand sales through a scalable infrastructure that manages real-time seat mapping, dynamic pricing, and secure transactions. It combines a clean user interface with advanced backend logic to ensure that large-scale events can be managed with professional-grade efficiency and zero data loss.
@@ -191,16 +191,16 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/TicketApp-FrontEnd" target="_blank">🔗 TicketApp – FrontEnd</a>   •
-  <a href="https://github.com/agussantinelli/TicketApp-BackEnd" target="_blank">🔗 TicketApp – BackEnd</a>   •
-  <a href="https://github.com/agussantinelli/TicketApp-Documentacion" target="_blank">🔗 TicketApp – Root Repo</a>
+  <a href="https://github.com/agussantinelli/TicketApp-FrontEnd" target="_blank">🔗 TicketApp - FrontEnd</a>   •
+  <a href="https://github.com/agussantinelli/TicketApp-BackEnd" target="_blank">🔗 TicketApp - BackEnd</a>   •
+  <a href="https://github.com/agussantinelli/TicketApp-Documentacion" target="_blank">🔗 TicketApp - Root Repo</a>
 </p>
 
 <hr />
 
-### 🎮 BuyJugador – Gaming Inventory & Sales System
+### 🎮 BuyJugador - Gaming Inventory & Sales System
 
-**(Academic group project – UTN FRRO)**
+**(Academic group project - UTN FRRO)**
 
 <p>
   A high-efficiency management system tailored for the gaming and electronic retail sector. This multi-client ecosystem features a robust architecture designed to synchronize inventory, sales, and administrative tasks across different platforms. By unifying business logic between Web and Desktop interfaces, it provides a seamless management experience that optimizes stock accuracy and accelerates the sales cycle for high-volume retailers.
@@ -215,17 +215,17 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/ProyectoIDE-BuyJugador" target="_blank">🔗 BuyJugador – Main repository</a>
+  <a href="https://github.com/agussantinelli/ProyectoIDE-BuyJugador" target="_blank">🔗 BuyJugador - Main repository</a>
 </p>
 
 <hr />
 
-### 💳 FinanzApp Desktop – Zero-Knowledge Wealth & Investment Manager
+### 💳 FinanzApp Desktop - Zero-Knowledge Wealth & Investment Manager
 
 **(Independent personal project)**
 
 <p>
-  A high-performance, <strong>100% offline-first</strong> native Windows 11 evolution of the FinanzApp ecosystem, engineered for individual investors who demand mathematical precision and complete data sovereignty. Built on a <strong>Zero-Knowledge local SQLite</strong> core, it consolidates multi-currency portfolios (Argentine &amp; US Stocks, CEDEARs, Crypto, Bonds) with live dual ARS/USD valuation, separate latent vs. realized P&amp;L tracking, implicit CEDEAR CCL parity, executive PDF/Excel reporting, and native Windows 11 integrations—without ever sending portfolio data to external servers.
+  A high-performance, <strong>100% offline-first</strong> native Windows 11 evolution of the FinanzApp ecosystem, engineered for individual investors who demand mathematical precision and complete data sovereignty. Built on a <strong>Zero-Knowledge local SQLite</strong> core, it consolidates multi-currency portfolios (Argentine &amp; US Stocks, CEDEARs, Crypto, Bonds) with live dual ARS/USD valuation, separate latent vs. realized P&amp;L tracking, implicit CEDEAR CCL parity, executive PDF/Excel reporting, and native Windows 11 integrations - without ever sending portfolio data to external servers.
 </p>
 
 <ul>
@@ -242,12 +242,12 @@
 
 <hr />
 
-### 🖐️ Actions By Signs – Real-Time Computer Vision & Touchless Control Engine
+### 🖐️ Actions By Signs - Real-Time Computer Vision & Touchless Control Engine
 
 **(Independent Personal Project)**
 
 <p>
-  A real-time Computer Vision and Human-Computer Interaction engine built to turn standard webcams into touchless desktop interfaces. <b>Actions By Signs</b> combines classical geometric image processing with neural landmark models to detect hands, facial landmarks, blinks, posture, and shapes—powering interactive 2D/3D air canvases, hands-free screen control, and background-optimized system automation.
+  A real-time Computer Vision and Human-Computer Interaction engine built to turn standard webcams into touchless desktop interfaces. <b>Actions By Signs</b> combines classical geometric image processing with neural landmark models to detect hands, facial landmarks, blinks, posture, and shapes - powering interactive 2D/3D air canvases, hands-free screen control, and background-optimized system automation.
 </p>
 
 <ul>
@@ -260,16 +260,18 @@
 
 <p>
   <em>This repository is currently maintained privately.</em>
+  <br><br>
+  &nbsp;•&nbsp; <a href="https://agussantinelli.github.io/Actions-By-Signs-Showcase/" target="_blank">✨ Live Showcase</a>
 </p>
 
 <hr />
 
-### 📊 Data By Frames – Real-Time Multi-Domain Computer Vision & Analytics Engine
+### 📊 Data By Frames - Real-Time Multi-Domain Computer Vision & Analytics Engine
 
 **(Independent Personal Project)**
 
 <p>
-  A real-time Computer Vision and video analytics engine built as the open-scene sibling to <b>Actions By Signs</b> to run neural inference and multi-object tracking on everyday hardware at fluid 1.0x playback. <b>Data By Frames</b> combines an asynchronous detector pipeline, 2D Kalman tracking, and sequential PyrLK optical flow across live screen capture, local MP4s, and RTSP streams—powering specialized domain engines for sports broadcasts, urban traffic, and retail stores.
+  A real-time Computer Vision and video analytics engine built as the open-scene sibling to <b>Actions By Signs</b> to run neural inference and multi-object tracking on everyday hardware at fluid 1.0x playback. <b>Data By Frames</b> combines an asynchronous detector pipeline, 2D Kalman tracking, and sequential PyrLK optical flow across live screen capture, local MP4s, and RTSP streams - powering specialized domain engines for sports broadcasts, urban traffic, and retail stores.
 </p>
 
 <ul>
@@ -288,9 +290,9 @@
 
 <hr />
 
-### 💰 ImpulsaMe – Java Crowdfunding Platform
+### 💰 ImpulsaMe - Java Crowdfunding Platform
 
-**(Academic group project – UTN FRRO)**
+**(Academic group project - UTN FRRO)**
 
 <p>
   A secure community-driven crowdfunding platform designed to empower innovative ideas through transparent social funding. ImpulsaMe provides a professional-grade ecosystem where entrepreneurs can pitch projects and receive contributions from a managed community. The platform focuses on trust and security, implementing a rigorous moderation workflow and role-based access control to protect both project creators and donors throughout the funding lifecycle.
@@ -305,12 +307,12 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/ImpulsaMe-Java" target="_blank">🔗 ImpulsaMe – Java Platform</a>
+  <a href="https://github.com/agussantinelli/ImpulsaMe-Java" target="_blank">🔗 ImpulsaMe - Java Platform</a>
 </p>
 
 <hr />
 
-### 🧬 GitData – GitHub Profile Analytics & SVG Engine
+### 🧬 GitData - GitHub Profile Analytics & SVG Engine
 
 **(Independent API & Interactive Widgets Ecosystem)**
 
@@ -327,7 +329,7 @@
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/GitData" target="_blank">🔗 GitData – Main Repository</a>   •
+  <a href="https://github.com/agussantinelli/GitData" target="_blank">🔗 GitData - Main Repository</a>   •
   <a href="https://git-data-web.vercel.app" target="_blank">✨ Live Showcase</a>
 </p>
 
@@ -335,16 +337,16 @@
 
 ## 🚧 Projects in Development
 
-### 🚗 EstacionAR – Smart Parking Ecosystem
+### 🚗 EstacionAR - Smart Parking Ecosystem
 
 **(Work in progress - Independent group project)**
 
 <p>
-  A native Android parking reservation platform transforming how drivers find, book, and pay for parking in high-density Argentine cities (focused on Rosario, Santa Fe). Originally prototyped in React Native/Expo and migrated to <strong>100% Native Kotlin + Jetpack Compose</strong> for maximum performance, EstacionAR digitalizes traditional parking operations across Drivers, Garage Owners, and Admins—combining hybrid maps, real-time pricing, Mercado Pago payments, Google Wallet passes, live CameraX QR check-in/out, and AES-256-GCM offline resilience for underground garages.
+  A native Android parking reservation platform transforming how drivers find, book, and pay for parking in high-density Argentine cities (focused on Rosario, Santa Fe). Originally prototyped in React Native/Expo and migrated to <strong>100% Native Kotlin + Jetpack Compose</strong> for maximum performance, EstacionAR digitalizes traditional parking operations across Drivers, Garage Owners, and Admins - combining hybrid maps, real-time pricing, Mercado Pago payments, Google Wallet passes, live CameraX QR check-in/out, and AES-256-GCM offline resilience for underground garages.
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> Decoupled 2-repository ecosystem — <strong>Android Native</strong> (Kotlin 2.2.10, AGP 9.4.1, Jetpack Compose Material 3, Retrofit 2, Coil, FCM) + <strong>Backend API</strong> (Node.js 22, Express 5.2, TypeScript 5.9, Prisma 5.21, PostgreSQL 16, Docker).</li>
+  <li>🛠 <strong>Stack:</strong> Decoupled 2-repository ecosystem - <strong>Android Native</strong> (Kotlin 2.2.10, AGP 9.4.1, Jetpack Compose Material 3, Retrofit 2, Coil, FCM) + <strong>Backend API</strong> (Node.js 22, Express 5.2, TypeScript 5.9, Prisma 5.21, PostgreSQL 16, Docker).</li>
   <li>🏗 <strong>Architecture & Logic:</strong> <strong>4-layer Clean Architecture + MVVM</strong> with Type-Safe Navigation (7 role-based graphs) and manual DI (AppContainer) on Android; <strong>15-module Domain Backend (12-file blueprint)</strong> with atomic <code>prisma.$transaction</code> anti-overbooking, <code>node-cron</code> jobs, and Code-First OpenAPI 3.1 via Zod.</li>
   <li>🗺️ <strong>Maps, QR & Offline Resilience:</strong> Dual hybrid map engine (<strong>Google Maps Compose + OpenStreetMap osmdroid</strong> with LruCache), live <strong>CameraX + ML Kit</strong> QR scanner, <strong>ZXing</strong> QR generator, <code>AES-256-GCM</code> (AndroidKeyStore + DataStore) encrypted offline cache, and zero-latency in-memory Demo Mode.</li>
   <li>🛡️ <strong>Payments, AI & Security:</strong> JWT + Google OAuth 2.0 + reCAPTCHA v2, <strong>Mercado Pago Checkout Pro</strong> (HMAC-SHA256 webhooks, <code>estacionar://</code> Deep Links, tiered refunds), <strong>Google Wallet Passes</strong> (JWT RS256), <strong>Firebase Cloud Messaging</strong>, <strong>OpenRouter AI</strong> request evaluation, Cloudinary streaming uploads, and <strong>PDFKit / ExcelJS</strong> executive reports.</li>
@@ -357,7 +359,7 @@
 
 <hr />
 
-### 🏎️ VUELTA F1NAL – Advanced Racing Analytics Platform
+### 🏎️ VUELTA F1NAL - Advanced Racing Analytics Platform
 
 **(Work in progress - Independent personal project)**
 
@@ -379,7 +381,7 @@ The first modern Formula 1 statistics platform designed to centralize live race 
 
 <hr />
 
-### 🎓 GradeSync Desktop – Personal Academic Management System
+### 🎓 GradeSync Desktop - Personal Academic Management System
 
 **(Work in progress - Independent personal project)**
 
@@ -396,7 +398,7 @@ The first modern Formula 1 statistics platform designed to centralize live race 
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/GradeSync-Desktop" target="_blank">🔗 GradeSync Desktop – Main Repository</a>
+  <a href="https://github.com/agussantinelli/GradeSync-Desktop" target="_blank">🔗 GradeSync Desktop - Main Repository</a>
 </p>
 
 ---
