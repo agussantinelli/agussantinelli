@@ -29,7 +29,7 @@
 - 🌍 Based in **Rosario, Argentina**.
 - 🧠 I specialize in building **high-performance systems** using **Clean Architecture**. My goal is to transform complex business requirements into scalable, mission-critical software.
 - ⚖️ **Licensing & Intellectual Property:** I apply strategic licensing to my work. My academic and community tools are shared under **GNU GPLv3** to ensure they remain open, while my proprietary architectures are protected by **Strict Copyright** (Most critical and mission-critical repositories are maintained as **Private**).
-- 💬 Comfortable navigating the full stack from **TypeScript** (React, Angular, Astro) and **React Native** to **.NET**, **Java (Spring Boot)**, and high-performance **Node.js** environments.
+- 💬 Comfortable navigating the full stack from **TypeScript** (SvelteKit, React, Angular, Astro) and **Kotlin / React Native** to **.NET 10**, **Bun (Elysia)**, **Java (Spring Boot)**, **Node.js**, and **Python**.
 - 🚀 **Strategic focus areas:**
   - 💹 **FinTech & Wealth Management:** Architecting the **FinanzApp** ecosystem (Web & Desktop) to resolve market fragmentation through real-time multi-currency consolidation and asset transparency.
   - 🎓 **Academic Infrastructure:** Re-engineering university management systems into high-scale, student-centric platforms designed to eliminate bureaucratic friction with **Sysacad Next**.
@@ -37,7 +37,7 @@
   - 🎫 **Event Ticketing & High-Demand Sales:** Crafting robust transactional engines capable of handling high-concurrency ticketing flows and secure payment processing with **TicketApp**.
   - 🌀 **Polymorphic E-commerce:** Engineering the **MarketFlex** core - a metamorphic architecture designed for structural adaptation across any commercial model (Physical, Services, or Digital).
   - 🛒 **Retail & Enterprise Inventory:** Ensuring stock integrity through high-precision synchronization and multi-platform management for retail leaders with **BuyJugador** and **ImpulsaMe**.
-  - 🏀 **Big Data & Sports Analytics:** Building **Promiedos NBA**, a high-performance engine for real-time statistical visualization and historical data synthesis.
+  - 🏀 **Sports Analytics & Live Data:** Engineered **Promiedos NBA**, a live-in-production platform unifying real-time NBA & Argentine LNB tracking, Bracket Challenge, FIBA World Cup, Olympics, and 80 years of basketball history.
   - 🏎️ **Predictive Motorsport Data:** Synchronizing decades of historical racing records with real-time telemetry to power high-fidelity outcome prediction engines in **VUELTA F1NAL**.
   - 📝 **Student Productivity Ecosystems:** Streamlining academic life through automated performance tracking and data-driven insights with the **GradeSync** ecosystem.
   - 🧬 **Developer Intelligence Analytics:** Extracting the true "Technical DNA" from GitHub profiles using a mathematical inference engine to generate interactive widgets and dynamic SVG dashboards with **GitData**.
@@ -50,7 +50,7 @@
 
 ### ⌨️ Languages & Core
 
-- **TypeScript**, **JavaScript**, **Kotlin**, **C#**, **Java**, **SQL**, **HTML**, **CSS**
+- **TypeScript**, **JavaScript**, **Kotlin**, **C#**, **Java**, **Python**, **SQL**, **HTML**, **CSS**
 
 ### ⚙️ Backend & Architecture
 
