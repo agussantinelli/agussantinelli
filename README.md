@@ -295,15 +295,15 @@
 **(Academic group project - UTN FRRO)**
 
 <p>
-  A secure community-driven crowdfunding platform designed to empower innovative ideas through transparent social funding. ImpulsaMe provides a professional-grade ecosystem where entrepreneurs can pitch projects and receive contributions from a managed community. The platform focuses on trust and security, implementing a rigorous moderation workflow and role-based access control to protect both project creators and donors throughout the funding lifecycle.
+  A server-rendered crowdfunding web platform built with <strong>Jakarta EE 10 (Servlets &amp; JSP)</strong> and <strong>MySQL</strong> to create, moderate, and fund community projects. Designed around a strict moderation lifecycle (<code>Pendiente → Activo → Cancelado/Borrado</code>) and role-based access control, it connects project creators, donors, and administrators with idempotent <strong>Stripe Checkout</strong> donations, milestone progress updates, and donor-gated community discussions.
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> <code>Jakarta EE 10</code> (Servlets & JSP), Apache Tomcat 10.1+, MySQL & Maven.</li>
-  <li>🏗 <strong>Architecture:</strong> Strict MVC implementation with Jakarta Server Pages for server-side rendering and <code>DAO</code> patterns for data isolation.</li>
-  <li>⚡ <strong>Core Features:</strong> Project lifecycle management, real-time funding evolution tracking, and an advanced moderation engine for administrators.</li>
-  <li>💸 <strong>Fintech Logic:</strong> Seamless <code>Stripe Checkout</code> integration for simplified global donations and anti-fraud balance validation.</li>
-  <li>🛡️ <strong>Security:</strong> Granular <code>RBAC</code> filters, secure session management, and project-level isolation to ensure data integrity across the platform.</li>
+  <li>🛠 <strong>Stack:</strong> <code>Jakarta EE 10</code> (Servlet 6.0, JSP 3.0, JSTL), Apache Tomcat 10.1+, MySQL 8 (<code>JDBC</code>), <code>Stripe API 24.8</code>, <code>Gson</code>, <code>JBCrypt</code> &amp; Maven.</li>
+  <li>🏗 <strong>Architecture:</strong> Strict <strong>MVC</strong> without heavy ORMs—<code>POJO</code> domain models, interface-backed <code>DAO</code> repositories over native JDBC, business servlets, and scriptlet-free SSR <code>JSP + JSTL</code> views with reusable fragments.</li>
+  <li>⚡ <strong>Core Domains &amp; Rules:</strong> Admin project approval/rejection workflow, milestone advances with image uploads, category &amp; country filtering, contact inbox, and <strong>donor-only commenting</strong> with soft-delete moderation.</li>
+  <li>💸 <strong>Payments &amp; Idempotency:</strong> <code>Stripe Checkout</code> sessions with ARS min/max bounds, self-donation prevention, unique UUID <code>paymentAttemptId</code> idempotency, and atomic <code>montoRecaudado</code> updates.</li>
+  <li>🛡️ <strong>Security &amp; RBAC:</strong> Central <code>AuthFilter</code> enforcing <code>Visitor</code>, <code>User</code>, and <code>Admin</code> permissions, <code>JBCrypt</code> password hashing, and controlled error redirects (<code>warning.jsp</code> / <code>forbidden.jsp</code>).</li>
 </ul>
 
 <p>
