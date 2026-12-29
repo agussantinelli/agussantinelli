@@ -199,15 +199,15 @@
 **(Academic group project - UTN FRRO)**
 
 <p>
-  A multi-client inventory and sales management system tailored for the gaming and electronics retail sector. Unifying business logic across a <strong>Blazor WebAssembly</strong> web app and a <strong>WinForms</strong> desktop client backed by a shared <strong>ASP.NET Core 8.0</strong> Web API, it streamlines product administration, supplier orders, real-time stock control, temporal pricing history, and automated business reporting.
+  A multi-client inventory and sales management system tailored for the gaming and electronics retail sector, built for the UTN-FRRO Software Development Technologies (IDE) course. Unifying business logic across a <strong>Blazor WebAssembly</strong> SPA and a <strong>WinForms</strong> MDI desktop client backed by a shared <strong>ASP.NET Core 8.0</strong> Web API and <strong>SQL Server</strong>, it streamlines product administration, supplier orders, real-time stock control, temporal buy/sell pricing history, and automated PNG/PDF business reporting.
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> .NET 8 (<code>Blazor WebAssembly</code> &amp; <code>WinForms</code> MDI), ASP.NET Core 8.0 (Minimal APIs, Swagger), SQL Server, <code>EF Core 8.0</code> &amp; <code>ADO.NET</code>.</li>
-  <li>🏗 <strong>Architecture:</strong> 8-project layered architecture (<code>DominioModelo</code>, <code>DominioServicios</code>, <code>Data</code>, <code>DTOs</code>, <code>WebAPI</code>, shared <code>ApiClient</code> with <code>TokenMessageHandler</code>, plus Web/Desktop clients) using Repository + <code>Unit of Work</code> and transactional workflows.</li>
-  <li>⚡ <strong>Core Domains &amp; Features:</strong> Sales &amp; supplier order lifecycles with automatic stock updates, temporal buy/sell price tracking, soft-delete low-stock monitoring, and a parallel-loaded KPI dashboard (<code>Task.WhenAll</code>).</li>
-  <li>📊 <strong>Reports &amp; Visualization:</strong> Automated PNG and PDF report generation using <code>ScottPlot 5.1</code> &amp; <code>PDFsharp 6.1</code> (embedded <code>DejaVu Sans</code> fonts) for multi-product price history and 7-day salesperson metrics via optimized <code>ADO.NET</code> queries.</li>
-  <li>🛡️ <strong>Security &amp; Roles:</strong> <code>JWT Bearer</code> auth with <code>BCrypt.Net</code> hashing, <code>Admin</code> / <code>Employee</code> RBAC across endpoints and UI, strict CORS isolation, and <code>EF Core</code> global query filters for soft deletes.</li>
+  <li>🛠 <strong>Stack:</strong> .NET 8 (<code>Blazor WebAssembly</code> with Bootstrap &amp; <code>Blazored.LocalStorage</code>, plus <code>WinForms</code> MDI with <code>HostBuilder</code> DI), ASP.NET Core 8.0 (Minimal APIs, Swagger/OpenAPI), SQL Server, <code>EF Core 8.0</code> &amp; <code>ADO.NET</code>.</li>
+  <li>🏗 <strong>Architecture:</strong> 8-project layered solution (<code>DominioModelo</code>, <code>DominioServicios</code>, <code>Data</code>, <code>DTOs</code>, <code>WebAPI</code>, shared typed <code>ApiClient</code> with <code>TokenMessageHandler</code> &amp; NoAuth client, plus Web/Desktop apps) using Repository + <code>Unit of Work</code> and transactional two-phase save workflows.</li>
+  <li>⚡ <strong>Core Domains &amp; Features:</strong> Sales (<code>Pending → Finalized</code>) and supplier order (<code>Pending → Received</code>) lifecycles with automatic stock updates, temporal buy/sell price tracking, low-stock monitoring, Argentine geographic seeding (<code>DbSeeder</code>), and a parallel-loaded KPI dashboard (<code>Task.WhenAll</code>).</li>
+  <li>📊 <strong>Reports &amp; Visualization:</strong> Automated PNG and PDF report generation using <code>ScottPlot 5.1</code> &amp; <code>PDFsharp 6.1</code> (embedded <code>DejaVu Sans</code> fonts) for multi-product price history charts and 7-day salesperson metrics via optimized <code>ADO.NET</code> queries.</li>
+  <li>🛡️ <strong>Security &amp; Roles:</strong> <code>JWT Bearer</code> auth with <code>BCrypt.Net</code> password hashing, <code>Admin</code> / <code>Employee</code> RBAC across API endpoints (<code>[Authorize]</code>), Blazor (<code>AuthorizeRouteView</code>), and WinForms UI, strict CORS isolation, and <code>EF Core</code> global query filters for soft deletes.</li>
 </ul>
 
 <p>
