@@ -362,6 +362,8 @@
 
 <hr />
 
+## 🚧 Projects in Development
+
 ### 🚗 EstacionAR – Smart Parking Ecosystem
 
 **(Work in progress - Independent group project)**
