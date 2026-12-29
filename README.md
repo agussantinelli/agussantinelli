@@ -103,7 +103,7 @@
   &nbsp;•&nbsp; <a href="https://finanzapp-arg.vercel.app" target="_blank">✨ Live App (finanzapp-arg.vercel.app)</a>
 </p>
 
----
+<hr />
 
 ### 🏀 Promiedos NBA – Multi-League Basketball & Analytics Platform
 
@@ -127,7 +127,7 @@
   &nbsp;•&nbsp; <a href="https://promiedos-nba.en-vivo.workers.dev" target="_blank">✨ Live App (promiedos-nba.en-vivo.workers.dev)</a>
 </p>
 
----
+<hr />
 
 ### 🌀 MarketFlex – Adaptive E-commerce & Marketplace Ecosystem
 
@@ -148,6 +148,7 @@
 <p>
   <em>This repository is currently maintained privately.</em>
 </p>
+
 <hr />
 
 ### 🎓 Sysacad Next – University Management System
@@ -197,25 +198,46 @@
 
 <hr />
 
-### 🧬 GitData – GitHub Profile Analytics & SVG Engine
+### 🎮 BuyJugador – Gaming Inventory & Sales System
 
-**(Independent API & Interactive Widgets Ecosystem)**
+**(Academic group project – UTN FRRO)**
 
 <p>
-  A powerful analytical engine that goes beyond simple statistics, acting as the ultimate tool to extract a developer's true <strong>"Technical DNA"</strong> from GitHub. It processes deep contribution history using an advanced mathematical inference engine to reveal specialization patterns, coding habits (like Code-Life Balance and time-of-day activity), and project quality. The platform features an impeccable Showcase of 13 interactive "Super Mini Layouts" ready to be embedded anywhere, and dynamically generates pixel-perfect SVG widgets via its backend API.
+  A high-efficiency management system tailored for the gaming and electronic retail sector. This multi-client ecosystem features a robust architecture designed to synchronize inventory, sales, and administrative tasks across different platforms. By unifying business logic between Web and Desktop interfaces, it provides a seamless management experience that optimizes stock accuracy and accelerates the sales cycle for high-volume retailers.
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack & Ecosystem:</strong> React 19 (Vite), Fastify (Node.js), TypeScript, pnpm Workspaces, and Vanilla CSS (Glassmorphism).</li>
-  <li>🏗 <strong>Architecture:</strong> High-performance Monorepo combining a modular Fastify API backend with a lightweight, autonomous React frontend. Features an advanced hybrid data fetching strategy using <code>Octokit</code> (<code>GraphQL + REST</code>).</li>
-  <li>⚡ <strong>Dynamic Core:</strong> Real-time on-the-fly <code>SVG</code> generation engine with <code>TTLCache</code>, enabling users to embed complex dashboards directly into any Markdown file without JavaScript.</li>
-  <li>🎨 <strong>UI/UX:</strong> Mobile-first pure CSS design featuring native Multi-Theme support (Dark/Light) and hot-swappable i18n (5 languages), with all components rigorously optimized.</li>
-  <li>🛡️ <strong>Quality & Security:</strong> Hardened API (Helmet, Rate Limiting), strict zero-regression strategy with 100% test coverage (Vitest + React Testing Library), CI/CD pipelines with SonarCloud Quality Gates, and seamless deployments to Vercel (Edge) and Railway.</li>
+  <li>🛠 <strong>Stack:</strong> .NET 8 (<code>Blazor WebAssembly</code> & WinForms), ASP.NET Core 8 Web API, SQL Server, EF Core & ADO.NET.</li>
+  <li>🏗 <strong>Architecture:</strong> Layered Clean Architecture with Repository + <code>Unit of Work</code> patterns and a shared <code>ApiClient</code> for unified logic.</li>
+  <li>⚡ <strong>Core Features:</strong> Real-time inventory tracking, multi-client support, and automated business report generation (PDF/PNG).</li>
+  <li>📊 <strong>Advanced Logic:</strong> High-performance data visualization with <code>ScottPlot</code>, custom business metrics, and optimized EF Core query patterns.</li>
+  <li>🛡️ <strong>Infrastructure:</strong> Secure JWT authentication, data isolation for sub-administrative roles, and robust error handling for mission-critical operations.</li>
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/GitData" target="_blank">🔗 GitData – Main Repository</a>   •
-  <a href="https://git-data-web.vercel.app" target="_blank">✨ Live Showcase</a>
+  <a href="https://github.com/agussantinelli/ProyectoIDE-BuyJugador" target="_blank">🔗 BuyJugador – Main repository</a>
+</p>
+
+<hr />
+
+### 💳 FinanzApp Desktop – Zero-Knowledge Wealth & Investment Manager
+
+**(Independent personal project)**
+
+<p>
+  A high-performance, <strong>100% offline-first</strong> native Windows 11 evolution of the FinanzApp ecosystem, engineered for individual investors who demand mathematical precision and complete data sovereignty. Built on a <strong>Zero-Knowledge local SQLite</strong> core, it consolidates multi-currency portfolios (Argentine &amp; US Stocks, CEDEARs, Crypto, Bonds) with live dual ARS/USD valuation, separate latent vs. realized P&amp;L tracking, implicit CEDEAR CCL parity, executive PDF/Excel reporting, and native Windows 11 integrations—without ever sending portfolio data to external servers.
+</p>
+
+<ul>
+  <li>🛠 <strong>Stack:</strong> .NET 10 (LTS), C# 14, <code>WinUI 3</code> (Windows App SDK), ASP.NET Core 10 Minimal APIs, EF Core 10, <strong>SQLite</strong>, QuestPDF (SVG charts) &amp; ClosedXML.</li>
+  <li>🏗 <strong>Architecture:</strong> Strict 8-project Clean Architecture with strict MVVM (CommunityToolkit.Mvvm, 10 native views, ADR-008 UI/Data isolation), Rich Domain Model, Repository + Unit of Work, and persistent offline cache (<code>CotizacionCache</code> &amp; PortafolioSnapshot).</li>
+  <li>⚡ <strong>Financial Engine:</strong> Weighted-average cost basis (PPP), dedicated <strong>Realized P&amp;L</strong> for partial/full sales, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, 6 live market desks + 8 global exchange schedules, and dual Offline/AI (OpenRouter) Excel/CSV import.</li>
+  <li>🔐 <strong>Windows 11 Native Experience:</strong> Optional <strong>Windows Hello / PIN / CredUI</strong> startup lock, background price alerts with native <strong>Windows 11 Toast notifications</strong>, instant <code>Ctrl+H</code> Privacy Mode, and 1-click safe SQLite Backup/Restore (<code>.db</code>).</li>
+  <li>🧪 <strong>Testing &amp; CI/CD:</strong> <strong>208/208 automated unit &amp; integration tests</strong> (xUnit, Moq &amp; SQLite in-memory), 0 NuGet vulnerabilities, and automated <strong>GitHub Actions</strong> CI with coverage reporting.</li>
+</ul>
+
+<p>
+  <em>This repository is currently maintained privately.</em>
 </p>
 
 <hr />
@@ -266,50 +288,6 @@
 
 <hr />
 
-### 🎮 BuyJugador – Gaming Inventory & Sales System
-
-**(Academic group project – UTN FRRO)**
-
-<p>
-  A high-efficiency management system tailored for the gaming and electronic retail sector. This multi-client ecosystem features a robust architecture designed to synchronize inventory, sales, and administrative tasks across different platforms. By unifying business logic between Web and Desktop interfaces, it provides a seamless management experience that optimizes stock accuracy and accelerates the sales cycle for high-volume retailers.
-</p>
-
-<ul>
-  <li>🛠 <strong>Stack:</strong> .NET 8 (<code>Blazor WebAssembly</code> & WinForms), ASP.NET Core 8 Web API, SQL Server, EF Core & ADO.NET.</li>
-  <li>🏗 <strong>Architecture:</strong> Layered Clean Architecture with Repository + <code>Unit of Work</code> patterns and a shared <code>ApiClient</code> for unified logic.</li>
-  <li>⚡ <strong>Core Features:</strong> Real-time inventory tracking, multi-client support, and automated business report generation (PDF/PNG).</li>
-  <li>📊 <strong>Advanced Logic:</strong> High-performance data visualization with <code>ScottPlot</code>, custom business metrics, and optimized EF Core query patterns.</li>
-  <li>🛡️ <strong>Infrastructure:</strong> Secure JWT authentication, data isolation for sub-administrative roles, and robust error handling for mission-critical operations.</li>
-</ul>
-
-<p>
-  <a href="https://github.com/agussantinelli/ProyectoIDE-BuyJugador" target="_blank">🔗 BuyJugador – Main repository</a>
-</p>
-
-<hr />
-
-### 💳 FinanzApp Desktop – Zero-Knowledge Wealth & Investment Manager
-
-**(Independent personal project)**
-
-<p>
-  A high-performance, <strong>100% offline-first</strong> native Windows 11 evolution of the FinanzApp ecosystem, engineered for individual investors who demand mathematical precision and complete data sovereignty. Built on a <strong>Zero-Knowledge local SQLite</strong> core, it consolidates multi-currency portfolios (Argentine &amp; US Stocks, CEDEARs, Crypto, Bonds) with live dual ARS/USD valuation, separate latent vs. realized P&amp;L tracking, implicit CEDEAR CCL parity, executive PDF/Excel reporting, and native Windows 11 integrations—without ever sending portfolio data to external servers.
-</p>
-
-<ul>
-  <li>🛠 <strong>Stack:</strong> .NET 10 (LTS), C# 14, <code>WinUI 3</code> (Windows App SDK), ASP.NET Core 10 Minimal APIs, EF Core 10, <strong>SQLite</strong>, QuestPDF (SVG charts) &amp; ClosedXML.</li>
-  <li>🏗 <strong>Architecture:</strong> Strict 8-project Clean Architecture with strict MVVM (CommunityToolkit.Mvvm, 10 native views, ADR-008 UI/Data isolation), Rich Domain Model, Repository + Unit of Work, and persistent offline cache (<code>CotizacionCache</code> &amp; PortafolioSnapshot).</li>
-  <li>⚡ <strong>Financial Engine:</strong> Weighted-average cost basis (PPP), dedicated <strong>Realized P&amp;L</strong> for partial/full sales, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, 6 live market desks + 8 global exchange schedules, and dual Offline/AI (OpenRouter) Excel/CSV import.</li>
-  <li>🔐 <strong>Windows 11 Native Experience:</strong> Optional <strong>Windows Hello / PIN / CredUI</strong> startup lock, background price alerts with native <strong>Windows 11 Toast notifications</strong>, instant <code>Ctrl+H</code> Privacy Mode, and 1-click safe SQLite Backup/Restore (<code>.db</code>).</li>
-  <li>🧪 <strong>Testing &amp; CI/CD:</strong> <strong>208/208 automated unit &amp; integration tests</strong> (xUnit, Moq &amp; SQLite in-memory), 0 NuGet vulnerabilities, and automated <strong>GitHub Actions</strong> CI with coverage reporting.</li>
-</ul>
-
-<p>
-  <em>This repository is currently maintained privately.</em>
-</p>
-
-<hr />
-
 ### 💰 ImpulsaMe – Java Crowdfunding Platform
 
 **(Academic group project – UTN FRRO)**
@@ -328,6 +306,29 @@
 
 <p>
   <a href="https://github.com/agussantinelli/ImpulsaMe-Java" target="_blank">🔗 ImpulsaMe – Java Platform</a>
+</p>
+
+<hr />
+
+### 🧬 GitData – GitHub Profile Analytics & SVG Engine
+
+**(Independent API & Interactive Widgets Ecosystem)**
+
+<p>
+  A powerful analytical engine that goes beyond simple statistics, acting as the ultimate tool to extract a developer's true <strong>"Technical DNA"</strong> from GitHub. It processes deep contribution history using an advanced mathematical inference engine to reveal specialization patterns, coding habits (like Code-Life Balance and time-of-day activity), and project quality. The platform features an impeccable Showcase of 13 interactive "Super Mini Layouts" ready to be embedded anywhere, and dynamically generates pixel-perfect SVG widgets via its backend API.
+</p>
+
+<ul>
+  <li>🛠 <strong>Stack & Ecosystem:</strong> React 19 (Vite), Fastify (Node.js), TypeScript, pnpm Workspaces, and Vanilla CSS (Glassmorphism).</li>
+  <li>🏗 <strong>Architecture:</strong> High-performance Monorepo combining a modular Fastify API backend with a lightweight, autonomous React frontend. Features an advanced hybrid data fetching strategy using <code>Octokit</code> (<code>GraphQL + REST</code>).</li>
+  <li>⚡ <strong>Dynamic Core:</strong> Real-time on-the-fly <code>SVG</code> generation engine with <code>TTLCache</code>, enabling users to embed complex dashboards directly into any Markdown file without JavaScript.</li>
+  <li>🎨 <strong>UI/UX:</strong> Mobile-first pure CSS design featuring native Multi-Theme support (Dark/Light) and hot-swappable i18n (5 languages), with all components rigorously optimized.</li>
+  <li>🛡️ <strong>Quality & Security:</strong> Hardened API (Helmet, Rate Limiting), strict zero-regression strategy with 100% test coverage (Vitest + React Testing Library), CI/CD pipelines with SonarCloud Quality Gates, and seamless deployments to Vercel (Edge) and Railway.</li>
+</ul>
+
+<p>
+  <a href="https://github.com/agussantinelli/GitData" target="_blank">🔗 GitData – Main Repository</a>   •
+  <a href="https://git-data-web.vercel.app" target="_blank">✨ Live Showcase</a>
 </p>
 
 <hr />
@@ -379,28 +380,6 @@
 
 <hr />
 
-### 🎓 GradeSync Desktop – Personal Academic Management System
-
-**(Work in progress - Independent personal project)**
-
-<p>
-  A high-end academic management tool engineered with .NET MAUI to empower students with precise control over their educational journey. GradeSync automates complex grade calculations and performance tracking, transforming academic data into intuitive visual insights. By leveraging a modern mobile interface and robust local persistence, it provides students with a seamless, reliable platform to monitor their GPA and academic progress in real-time.
-</p>
-
-<ul>
-  <li>🛠 <strong>Stack:</strong> <code>.NET MAUI</code>, C# 12, XAML & <code>SQLite</code>.</li>
-  <li>🏗 <strong>Architecture:</strong> Strict <code>MVVM</code> (Model-View-ViewModel) design ensuring clean separation of concerns and scalability.</li>
-  <li>⚡ <strong>Core Features:</strong> Automated GPA/Academic average calculations, intelligent grade categorization, and dynamic performance dashboards.</li>
-  <li>📂 <strong>Smart Organization:</strong> Advanced data grouping via <code>CollectionView</code> for optimized navigation and clarity of academic records.</li>
-  <li>💾 <strong>Infrastructure:</strong> Local-first persistence using SQLite for maximum reliability and offline data integrity.</li>
-</ul>
-
-<p>
-  <a href="https://github.com/agussantinelli/GradeSync-Desktop" target="_blank">🔗 GradeSync Desktop – Main Repository</a>
-</p>
-
-<hr />
-
 ### 🏎️ VUELTA F1NAL – Advanced Racing Analytics Platform
 
 **(Work in progress - Independent personal project)**
@@ -419,6 +398,28 @@ The first modern Formula 1 statistics platform designed to centralize live race 
 
 <p>
   <a href="https://github.com/agussantinelli/VUELTA-F1NAL" target="_blank">🔗 VUELTA F1NAL</a>
+</p>
+
+<hr />
+
+### 🎓 GradeSync Desktop – Personal Academic Management System
+
+**(Work in progress - Independent personal project)**
+
+<p>
+  A high-end academic management tool engineered with .NET MAUI to empower students with precise control over their educational journey. GradeSync automates complex grade calculations and performance tracking, transforming academic data into intuitive visual insights. By leveraging a modern mobile interface and robust local persistence, it provides students with a seamless, reliable platform to monitor their GPA and academic progress in real-time.
+</p>
+
+<ul>
+  <li>🛠 <strong>Stack:</strong> <code>.NET MAUI</code>, C# 12, XAML & <code>SQLite</code>.</li>
+  <li>🏗 <strong>Architecture:</strong> Strict <code>MVVM</code> (Model-View-ViewModel) design ensuring clean separation of concerns and scalability.</li>
+  <li>⚡ <strong>Core Features:</strong> Automated GPA/Academic average calculations, intelligent grade categorization, and dynamic performance dashboards.</li>
+  <li>📂 <strong>Smart Organization:</strong> Advanced data grouping via <code>CollectionView</code> for optimized navigation and clarity of academic records.</li>
+  <li>💾 <strong>Infrastructure:</strong> Local-first persistence using SQLite for maximum reliability and offline data integrity.</li>
+</ul>
+
+<p>
+  <a href="https://github.com/agussantinelli/GradeSync-Desktop" target="_blank">🔗 GradeSync Desktop – Main Repository</a>
 </p>
 
 ---
