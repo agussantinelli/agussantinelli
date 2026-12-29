@@ -93,7 +93,7 @@
     <li> <strong>🏗️ Architecture &amp; Cloud Deploy:</strong> Clean Architecture (7-project solution) with Repository &amp; Unit of Work, Minimal APIs, compiled queries &amp; server-side pagination, Polly resilience (<code>StandardResilienceHandler</code>), <code>MemoryCache</code> pre-warming, TanStack Query optimistic updates, chunk-retry recovery, and full production deployment on <strong>Vercel + Railway (Docker) + Cloud SQL Server</strong>. </li>
     <li> <strong>⚡ Features:</strong> Multi-asset management, live market data &amp; RSS financial news (Yahoo Finance, CoinGecko, DolarAPI), <strong>Realized vs. Latent P&amp;L</strong>, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, <strong>Global Privacy Mode (<code>Ctrl+H</code>)</strong>, 9 Global Market Clocks, AI/offline Excel &amp; CSV imports, <strong>FinanzAI</strong> (OpenRouter :free rotation + Streamdown SSE + 18-FAQ guide), PDF (embedded SVG) &amp; multi-sheet Excel reports, Chart.js dashboards, and Mobile-First Neon-Dark UX. </li>
     <li> <strong>🛡️ Security &amp; Observability:</strong> Encrypted <strong><code>JWE</code> (JSON Web Encryption)</strong> auth with configurable <strong>Session Killer</strong>, BCrypt, Google Identity OAuth 2.0, invisible <strong>reCAPTCHA v3</strong>, Rate Limiting, <strong>Sentry</strong> runtime observability, OWASP Edge headers, and strict Zod schema validation. </li>
-    <li> <strong>🧪 Testing &amp; CI/CD:</strong> <strong>+1,000 automated tests</strong> (<strong>300+</strong> xUnit &amp; Moq tests on .NET 10 Backend with 0 NuGet vulnerabilities + <strong>700+</strong> Frontend tests including Vitest unit tests, MSW integration tests &amp; 21 Playwright E2E flows across 10 specs including mobile responsive audits) and automated <strong>GitHub Actions</strong> CI/CD. </li>
+    <li> <strong>🧪 Testing &amp; CI/CD:</strong> <strong>+1,000 automated tests</strong> (<strong>+300</strong> xUnit &amp; Moq tests on .NET 10 Backend with 0 NuGet vulnerabilities + <strong>+700</strong> Frontend tests including Vitest unit tests, MSW integration tests &amp; <strong>+20</strong> Playwright E2E flows including mobile responsive audits) and automated <strong>GitHub Actions</strong> CI/CD. </li>
   </ul>
 </div>
 
@@ -134,15 +134,15 @@
 **(Independent Personal Project)**
 
 <p>
-  The "Flex Factor" defined: A high-performance, polymorphic core designed for total structural metamorphosis. MarketFlex is a modular marketplace architecture engineered to adapt to diametrically opposed business models - from high-density retail and professional services to digital collectibles - without rewriting the core engine. It addresses the fragmentation of modern e-commerce by providing a robust, vendor-agnostic infrastructure that seamlessly amolds its UI, state management, and processing logic to the nature of the product.
+  The "Flex Factor" defined: A high-performance, polymorphic core designed for total structural metamorphosis. MarketFlex is a decoupled 2-repository marketplace architecture engineered to adapt to diametrically opposed business models—from high-density retail and professional services to digital collectibles—without rewriting the core engine. Built with <strong>Astro 5 Islands</strong> + <strong>React 19</strong> on the frontend and <strong>Hono + Drizzle ORM + PostgreSQL</strong> on the backend, it unifies real-time SSE AI curation, Mercado Pago Checkout Pro, ZipNova logistics, and an Individual-First NxM promotion engine.
 </p>
 
 <ul>
-  <li>🛠 <b>Stack:</b> Astro 5.17+ (Islands Architecture), React 19+, <b>Hono 🔥</b> (High-Performance Backend), PostgreSQL, <code>Drizzle ORM</code>, Ky & Sileo.</li>
-  <li>🏗 <b>Architecture:</b> <code>Astro Islands</code> for selective hydration and maximum TTI, Feature-Based Modular Monolith, and Zero-Pollution Swagger API documentation.</li>
-  <li>🔐 <b>Security & Identity:</b> Dual-Token Auth (JWT & Refresh Token Rotation), Google/Facebook Social Handshake, and invisible reCAPTCHA v3 protection.</li>
-  <li>🤖 <b>AI Integration:</b> Specialized <b>OpenRouter (<code>GPT-OSS-120B</code>)</b> cognitive assistant with <b>Real-time SSE Streaming</b> and <b>Streamdown</b> for intelligent product tagging and contextual support.</li>
-  <li>🧪 <b>Ecosystem of Testing (180+ Test Files / 1000+ Tests):</b> A mission-critical suite ensuring 100% logic reliability. Unit/Integration via <b>Vitest & <code>MSW</code></b>, and 10+ End-to-End flows with <b>Playwright</b>.</li>
+  <li>🛠 <strong>Stack:</strong> Astro 5.17 (SSR/Islands), React 19.2, TypeScript 5.9, <strong>Hono 4.12</strong> (Node.js 20 LTS), <strong>PostgreSQL 15+</strong>, <code>Drizzle ORM 0.45</code>, <code>Zustand 5</code> + <code>Nanostores</code>, Ky, Sileo, Triple Chart Engine (Recharts / ApexCharts / Chart.js), Cloudinary, Nodemailer &amp; pnpm 10.</li>
+  <li>🏗 <strong>Architecture:</strong> Selective-hydration <code>Astro Islands</code> with Dual-Engine State, SSR-first SEO pagination, and <code>WCAG 2.1</code> A11y; Backend built as a <strong>Feature-Based Modular Monolith</strong> enforcing a strict <strong>7-File Blueprint</strong> per domain, <strong>Zero-Pollution</strong> <code>@hono/zod-openapi</code> (OpenAPI 3.0) contracts, ID-first <code>Hybrid Fetching</code>, and ACID <code>db.transaction</code> stock locking (<code>stock</code> vs. <code>stockComprometido</code>).</li>
+  <li>⚡ <strong>Commerce, Promotions &amp; Analytics:</strong> Multi-stage checkout, <strong>Individual-First NxM Promotion Engine</strong> (<code>3x2</code>, <code>2x1</code>, cascaded discounts), <strong>Mercado Pago Checkout Pro</strong> (server-to-API verification), <strong>ZipNova</strong> CP/weight shipping quoting &amp; tracking, <code>WhatsApp</code> payment-proof deep linking, Binary Views RBAC (<code>Admin</code> / <code>Seller</code>) with Triple Chart analytics, and non-blocking <code>Nodemailer</code> alerts.</li>
+  <li>🤖 <strong>AI &amp; Security:</strong> <strong>OpenRouter (<code>GPT-OSS-120B</code>)</strong> assistant with <strong>Real-time SSE Streaming</strong> (<code>Streamdown</code>) &amp; semantic SEO tag generation; <strong>Dual-Token JWT</strong> (15m access + 7d refresh rotation &amp; breach detection), Google GSI &amp; Facebook OAuth, invisible <code>reCAPTCHA v3</code>, <code>sanitize-html</code> XSS middleware, tiered rate limiting, <code>Security Event Logger</code>, and stealth <code>404</code> RBAC redirects.</li>
+  <li>🧪 <strong>Testing &amp; CI/CD (+1,000 Automated Tests):</strong> Zero-regression suite with <strong>+500</strong> Frontend unit tests (+90 files) + <strong>+50</strong> Frontend integration tests (+15 files, Vitest + <code>MSW</code>) + <strong>+10</strong> <strong>Playwright</strong> E2E flows, alongside <strong>+400</strong> Backend unit &amp; Hono-native <code>app.request()</code> integration tests (+70 files, Vitest + <code>MSW</code> + <code>Faker.js</code>), orchestrated via <strong>GitHub Actions</strong>.</li>
 </ul>
 
 <p>
@@ -233,7 +233,7 @@
   <li>🏗 <strong>Architecture:</strong> Strict 8-project Clean Architecture with strict MVVM (CommunityToolkit.Mvvm, 10 native views, ADR-008 UI/Data isolation), Rich Domain Model, Repository + Unit of Work, and persistent offline cache (<code>CotizacionCache</code> &amp; PortafolioSnapshot).</li>
   <li>⚡ <strong>Financial Engine:</strong> Weighted-average cost basis (PPP), dedicated <strong>Realized P&amp;L</strong> for partial/full sales, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, 6 live market desks + 8 global exchange schedules, and dual Offline/AI (OpenRouter) Excel/CSV import.</li>
   <li>🔐 <strong>Windows 11 Native Experience:</strong> Optional <strong>Windows Hello / PIN / CredUI</strong> startup lock, background price alerts with native <strong>Windows 11 Toast notifications</strong>, instant <code>Ctrl+H</code> Privacy Mode, and 1-click safe SQLite Backup/Restore (<code>.db</code>).</li>
-  <li>🧪 <strong>Testing &amp; CI/CD:</strong> <strong>208/208 automated unit &amp; integration tests</strong> (xUnit, Moq &amp; SQLite in-memory), 0 NuGet vulnerabilities, and automated <strong>GitHub Actions</strong> CI with coverage reporting.</li>
+  <li>🧪 <strong>Testing &amp; CI/CD:</strong> <strong>+200 automated unit &amp; integration tests</strong> (xUnit, Moq &amp; SQLite in-memory), 0 NuGet vulnerabilities, and automated <strong>GitHub Actions</strong> CI with coverage reporting.</li>
 </ul>
 
 <p>
@@ -251,7 +251,7 @@
 </p>
 
 <ul>
-  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, MediaPipe 1.2 (Tasks API), NumPy 2.4, <b>pystray</b> 0.19, <b>uv</b> (pyproject.toml + uv.lock) & <b>pytest</b> 9.2 (44 tests).</li>
+  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, MediaPipe 1.2 (Tasks API), NumPy 2.4, <b>pystray</b> 0.19, <b>uv</b> (pyproject.toml + uv.lock) & <b>pytest</b> 9.2 (+40 tests).</li>
   <li>🏗 <b>Architecture & Background Mode:</b> Decoupled pipeline (camera, detectors, geometry, ui, actions) with shared <code>BGR→RGB</code> inference, per-stage FPS benchmarking, detached <b>System Tray</b> execution, Eco idle-throttling, headless rendering, and active-window auto-profile switching.</li>
   <li>🎨 <b>Interactive 2D & 3D Air Canvases:</b> Smooth 2D air drawing (<code>OneEuroFilter2D</code>) with geometric corrector, <i>Auto-Shape</i>, and PNG export, plus a NumPy 3D perspective engine supporting 7 solids with guided drawing-to-3D creation, rotation, and bimanual scaling.</li>
   <li>🖱️ <b>Touchless Control & Action Engine:</b> Native Windows input via <code>ctypes</code> featuring a floating <b>Hand Scroller</b>, <b>Full Air Mouse</b> (intent-pose gating, anti-jump click freeze, ESC safety lock), hands-free <b>Blink Scroll & Wink Clicks</b>, and profile-driven actions (<code>actions.json</code>).</li>
@@ -275,7 +275,7 @@
 </p>
 
 <ul>
-  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, YOLOv8 (<code>ONNX Runtime</code>), MediaPipe 1.2 (EfficientDet-Lite2), NumPy 2.4, <b>Win32 GDI</b>, <b>FPDF2</b>, Matplotlib, <b>uv</b> &amp; <b>pytest</b> (72 tests).</li>
+  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, YOLOv8 (<code>ONNX Runtime</code>), MediaPipe 1.2 (EfficientDet-Lite2), NumPy 2.4, <b>Win32 GDI</b>, <b>FPDF2</b>, Matplotlib, <b>uv</b> &amp; <b>pytest</b> (+70 tests).</li>
   <li>🏗 <b>Architecture &amp; Real-Time Pipeline:</b> Decoupled capture, detection, tracking, and analytics layers featuring non-blocking daemon inference, 2D Kalman + <code>PyrLK</code> sequential recovery, scene-cut resets, per-stage FPS benchmarking, and synchronized <code>MP4 + JSONL</code> recording.</li>
   <li>⚽ <b>Sports Analytics (Broadcast Football):</b> <code>HSV + CIE Lab</code> convex pitch hull excluding stands, 18D torso-and-short color descriptors for striped kits, 2-NN referee isolation, strict goal-area goalkeeper rules, hybrid ball tracking, and live possession HUD.</li>
   <li>🚗 <b>Urban Traffic &amp; PDF Reports:</b> Classified multi-vehicle counting, 2.0s periodic color re-validation, stopped and <i>WRONG WAY</i> alerts with evidence crops, homography speed estimation, and automated 220 DPI multi-page PDF reports + CSV/JSON.</li>
@@ -350,7 +350,7 @@
   <li>🏗 <strong>Architecture & Logic:</strong> <strong>4-layer Clean Architecture + MVVM</strong> with Type-Safe Navigation (7 role-based graphs) and manual DI (AppContainer) on Android; <strong>15-module Domain Backend (12-file blueprint)</strong> with atomic <code>prisma.$transaction</code> anti-overbooking, <code>node-cron</code> jobs, and Code-First OpenAPI 3.1 via Zod.</li>
   <li>🗺️ <strong>Maps, QR & Offline Resilience:</strong> Dual hybrid map engine (<strong>Google Maps Compose + OpenStreetMap osmdroid</strong> with LruCache), live <strong>CameraX + ML Kit</strong> QR scanner, <strong>ZXing</strong> QR generator, <code>AES-256-GCM</code> (AndroidKeyStore + DataStore) encrypted offline cache, and zero-latency in-memory Demo Mode.</li>
   <li>🛡️ <strong>Payments, AI & Security:</strong> JWT + Google OAuth 2.0 + reCAPTCHA v2, <strong>Mercado Pago Checkout Pro</strong> (HMAC-SHA256 webhooks, <code>estacionar://</code> Deep Links, tiered refunds), <strong>Google Wallet Passes</strong> (JWT RS256), <strong>Firebase Cloud Messaging</strong>, <strong>OpenRouter AI</strong> request evaluation, Cloudinary streaming uploads, and <strong>PDFKit / ExcelJS</strong> executive reports.</li>
-  <li>🧪 <strong>Testing & Quality:</strong> Zero-regression suite with <strong>1,456 Backend tests</strong> (124 files, Vitest + Supertest) and <strong>122 Android tests</strong> (37 files: 26 JVM + 11 Compose UI/E2E), automated <strong>GitHub Actions</strong> CI/CD, and <strong>SonarCloud</strong> Quality Gates (≥ 80% coverage, Security Rating A).</li>
+  <li>🧪 <strong>Testing & Quality:</strong> Zero-regression suite with <strong>+1,450 Backend tests</strong> (+120 files, Vitest + Supertest) and <strong>+120 Android tests</strong> (+35 files covering JVM &amp; Compose UI/E2E), automated <strong>GitHub Actions</strong> CI/CD, and <strong>SonarCloud</strong> Quality Gates (≥ 80% coverage, Security Rating A).</li>
 </ul>
 
 <p>
