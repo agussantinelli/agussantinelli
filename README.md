@@ -100,7 +100,7 @@
 <p>
   <em>This repository is currently maintained privately.</em>
   <br><br>
-  &nbsp;•&nbsp; <a href="https://finanzapp-arg.vercel.app" target="_blank">✨ Live App (finanzapp-arg.vercel.app)</a>
+  <a href="https://finanzapp-arg.vercel.app" target="_blank">✨ Live App (finanzapp-arg.vercel.app)</a>
 </p>
 
 <hr />
@@ -124,7 +124,7 @@
 <p>
   <em>These repositories are currently maintained privately.</em>
   <br><br>
-  &nbsp;•&nbsp; <a href="https://promiedos-nba.en-vivo.workers.dev" target="_blank">✨ Live App (promiedos-nba.en-vivo.workers.dev)</a>
+  <a href="https://promiedos-nba.en-vivo.workers.dev" target="_blank">✨ Live App (promiedos-nba.en-vivo.workers.dev)</a>
 </p>
 
 <hr />
@@ -261,7 +261,7 @@
 <p>
   <em>This repository is currently maintained privately.</em>
   <br><br>
-  &nbsp;•&nbsp; <a href="https://agussantinelli.github.io/Actions-By-Signs-Showcase/" target="_blank">✨ Live Showcase</a>
+  <a href="https://agussantinelli.github.io/Actions-By-Signs-Showcase/" target="_blank">✨ Live Showcase</a>
 </p>
 
 <hr />
@@ -285,7 +285,7 @@
 <p>
   <em>This repository is currently maintained privately.</em> 
   <br><br>    
-  &nbsp;•&nbsp; <a href="https://agussantinelli.github.io/Data-By-Frames-Showcase/" target="_blank">✨ Live Showcase</a>
+  <a href="https://agussantinelli.github.io/Data-By-Frames-Showcase/" target="_blank">✨ Live Showcase</a>
 </p>
 
 <hr />
