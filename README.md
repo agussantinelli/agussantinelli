@@ -179,15 +179,15 @@
 **(Academic group project - UTN FRRO)**
 
 <p>
-  A high-end marketplace for event ticketing, providing a seamless and secure experience for both attendees and organizers. The platform addresses the critical challenge of high-demand sales through a scalable infrastructure that manages real-time seat mapping, dynamic pricing, and secure transactions. It combines a clean user interface with advanced backend logic to ensure that large-scale events can be managed with professional-grade efficiency and zero data loss.
+  A full-stack event ticketing marketplace connecting attendees, event organizers, and platform administrators. Built with a <strong>React 19 + TypeScript</strong> SPA and a <strong>Node.js / Express 5</strong> REST API backed by <strong>Prisma &amp; MySQL</strong>, it manages the complete ticketing lifecycle: event approval workflows, enumerated/hybrid venue seating, real-time seat reservations, <strong>Stripe Checkout</strong> payments, instant <strong>PDF</strong> ticket generation, and an <strong>OpenRouter AI</strong> support assistant.
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> React 19.1+ (Vite & TypeScript), Node.js 18+ (Express), Prisma 6+ & MySQL.</li>
-  <li>🏗 <strong>Architecture:</strong> Strict Layered Architecture (Domain, Services, Repositories) following modern Clean Architecture principles.</li>
-  <li>⚡ <strong>Core Features:</strong> Interactive <code>SVG</code>-based seat selection, dynamic event management, and automated PDF e-ticket generation with <code>QR</code> codes.</li>
-  <li>💸 <strong>Integrations:</strong> Seamless <code>Stripe Checkout</code> integration for handling global payments and AI-integrated support for automated user assistance.</li>
-  <li>🛡️ <strong>Validation:</strong> Robust server-side validation using <code>Zod</code>, comprehensive role guards for administrative isolation, and secure session management.</li>
+  <li>🛠 <strong>Stack:</strong> React 19.1 (Vite 6.4, TypeScript 5.8, React Router 6, Axios, <code>jsPDF</code>), Node.js 18+ (<code>Express 5.1</code>, TypeScript 5.9), <code>Prisma 6.17</code> &amp; MySQL.</li>
+  <li>🏗 <strong>Architecture:</strong> Modular Express backend (<code>*.router.ts</code> / <code>*.controller.ts</code>, raw-body Stripe webhooks, global error handler) paired with a React <code>Context API</code> SPA (<code>AuthContext</code>, <code>CartContext</code>, <code>EventsContext</code>, <code>EventDetailContext</code>) and <code>AuthRoute</code> role guards.</li>
+  <li>⚡ <strong>Core Domains &amp; Features:</strong> Event approval &amp; featuring workflow, <code>enumerated</code> / <code>nonEnumerated</code> / <code>hybrid</code> venue sectors with <code>SeatEvent</code> availability maps (6-ticket per-user limit), <code>Nodemailer</code> emails, and instant <code>jsPDF</code> ticket downloads.</li>
+  <li>💸 <strong>Payments &amp; AI:</strong> <code>Stripe Checkout</code> with seat locking, webhook + 8-retry polling confirmation (<code>/pay/processing</code>) and manual release, plus an <code>OpenRouter</code> (Deepseek/Gemma) AI chat assistant and admin support reply generator.</li>
+  <li>🛡️ <strong>Security &amp; Testing:</strong> <code>JWT Bearer</code> with server-restart <code>BOOT_ID</code> token invalidation, <code>bcryptjs</code>, Google Auth, <code>reCAPTCHA v2</code>, <code>Helmet</code> &amp; <code>Zod</code> validation, backed by <strong>Jest + Supertest</strong> (unit/integration), <strong>Vitest</strong>, and <strong>Playwright</strong> E2E tests.</li>
 </ul>
 
 <p>
