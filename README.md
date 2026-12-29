@@ -203,19 +203,19 @@
 **(Academic group project - UTN FRRO)**
 
 <p>
-  A high-efficiency management system tailored for the gaming and electronic retail sector. This multi-client ecosystem features a robust architecture designed to synchronize inventory, sales, and administrative tasks across different platforms. By unifying business logic between Web and Desktop interfaces, it provides a seamless management experience that optimizes stock accuracy and accelerates the sales cycle for high-volume retailers.
+  A multi-client inventory and sales management system tailored for the gaming and electronics retail sector. Unifying business logic across a <strong>Blazor WebAssembly</strong> web app and a <strong>WinForms</strong> desktop client backed by a shared <strong>ASP.NET Core 8.0</strong> Web API, it streamlines product administration, supplier orders, real-time stock control, temporal pricing history, and automated business reporting.
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> .NET 8 (<code>Blazor WebAssembly</code> & WinForms), ASP.NET Core 8 Web API, SQL Server, EF Core & ADO.NET.</li>
-  <li>🏗 <strong>Architecture:</strong> Layered Clean Architecture with Repository + <code>Unit of Work</code> patterns and a shared <code>ApiClient</code> for unified logic.</li>
-  <li>⚡ <strong>Core Features:</strong> Real-time inventory tracking, multi-client support, and automated business report generation (PDF/PNG).</li>
-  <li>📊 <strong>Advanced Logic:</strong> High-performance data visualization with <code>ScottPlot</code>, custom business metrics, and optimized EF Core query patterns.</li>
-  <li>🛡️ <strong>Infrastructure:</strong> Secure JWT authentication, data isolation for sub-administrative roles, and robust error handling for mission-critical operations.</li>
+  <li>🛠 <strong>Stack:</strong> .NET 8 (<code>Blazor WebAssembly</code> &amp; <code>WinForms</code> MDI), ASP.NET Core 8.0 (Minimal APIs, Swagger), SQL Server, <code>EF Core 8.0</code> &amp; <code>ADO.NET</code>.</li>
+  <li>🏗 <strong>Architecture:</strong> 8-project layered architecture (<code>DominioModelo</code>, <code>DominioServicios</code>, <code>Data</code>, <code>DTOs</code>, <code>WebAPI</code>, shared <code>ApiClient</code> with <code>TokenMessageHandler</code>, plus Web/Desktop clients) using Repository + <code>Unit of Work</code> and transactional workflows.</li>
+  <li>⚡ <strong>Core Domains &amp; Features:</strong> Sales &amp; supplier order lifecycles with automatic stock updates, temporal buy/sell price tracking, soft-delete low-stock monitoring, and a parallel-loaded KPI dashboard (<code>Task.WhenAll</code>).</li>
+  <li>📊 <strong>Reports &amp; Visualization:</strong> Automated PNG and PDF report generation using <code>ScottPlot 5.1</code> &amp; <code>PDFsharp 6.1</code> (embedded <code>DejaVu Sans</code> fonts) for multi-product price history and 7-day salesperson metrics via optimized <code>ADO.NET</code> queries.</li>
+  <li>🛡️ <strong>Security &amp; Roles:</strong> <code>JWT Bearer</code> auth with <code>BCrypt.Net</code> hashing, <code>Admin</code> / <code>Employee</code> RBAC across endpoints and UI, strict CORS isolation, and <code>EF Core</code> global query filters for soft deletes.</li>
 </ul>
 
 <p>
-  <a href="https://github.com/agussantinelli/ProyectoIDE-BuyJugador" target="_blank">🔗 BuyJugador - Main repository</a>
+  <a href="https://github.com/agussantinelli/BuyJugador" target="_blank">🔗 BuyJugador - Main repository</a>
 </p>
 
 <hr />
