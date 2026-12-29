@@ -90,9 +90,9 @@
 <div class="project-summary">
   <ul>
     <li> <strong>🛠 Stack:</strong> React 19.2 (Vite 6.4, React Router 7, TanStack Query 5, TypeScript 5, Material UI 7.3), <strong>ASP.NET Core 10.0</strong> (Minimal APIs, .NET 10 LTS, C# 14), EF Core 10, <strong>SQL Server</strong> (MonsterASP.NET Cloud), QuestPDF, ClosedXML, Cloudinary &amp; Sentry. </li>
-    <li> <strong>🏗️ Architecture &amp; Cloud Deploy:</strong> Clean Architecture (7-project solution) with Repository &amp; Unit of Work, Minimal APIs, compiled queries &amp; server-side pagination, Polly resilience (StandardResilienceHandler), MemoryCache pre-warming, TanStack Query optimistic updates, chunk-retry recovery, and full production deployment on <strong>Vercel + Railway (Docker) + Cloud SQL Server</strong>. </li>
-    <li> <strong>⚡ Features:</strong> Multi-asset management, live market data &amp; RSS financial news (Yahoo Finance, CoinGecko, DolarAPI), <strong>Realized vs. Latent P&amp;L</strong>, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, <strong>Global Privacy Mode (Ctrl+H)</strong>, 9 Global Market Clocks, AI/offline Excel &amp; CSV imports, <strong>FinanzAI</strong> (OpenRouter :free rotation + Streamdown SSE + 18-FAQ guide), PDF (embedded SVG) &amp; multi-sheet Excel reports, Chart.js dashboards, and Mobile-First Neon-Dark UX. </li>
-    <li> <strong>🛡️ Security &amp; Observability:</strong> Encrypted <strong>JWE (JSON Web Encryption)</strong> auth with configurable <strong>Session Killer</strong>, BCrypt, Google Identity OAuth 2.0, invisible <strong>reCAPTCHA v3</strong>, Rate Limiting, <strong>Sentry</strong> runtime observability, OWASP Edge headers, and strict Zod schema validation. </li>
+    <li> <strong>🏗️ Architecture &amp; Cloud Deploy:</strong> Clean Architecture (7-project solution) with Repository &amp; Unit of Work, Minimal APIs, compiled queries &amp; server-side pagination, Polly resilience (<code>StandardResilienceHandler</code>), <code>MemoryCache</code> pre-warming, TanStack Query optimistic updates, chunk-retry recovery, and full production deployment on <strong>Vercel + Railway (Docker) + Cloud SQL Server</strong>. </li>
+    <li> <strong>⚡ Features:</strong> Multi-asset management, live market data &amp; RSS financial news (Yahoo Finance, CoinGecko, DolarAPI), <strong>Realized vs. Latent P&amp;L</strong>, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, <strong>Global Privacy Mode (<code>Ctrl+H</code>)</strong>, 9 Global Market Clocks, AI/offline Excel &amp; CSV imports, <strong>FinanzAI</strong> (OpenRouter :free rotation + Streamdown SSE + 18-FAQ guide), PDF (embedded SVG) &amp; multi-sheet Excel reports, Chart.js dashboards, and Mobile-First Neon-Dark UX. </li>
+    <li> <strong>🛡️ Security &amp; Observability:</strong> Encrypted <strong><code>JWE</code> (JSON Web Encryption)</strong> auth with configurable <strong>Session Killer</strong>, BCrypt, Google Identity OAuth 2.0, invisible <strong>reCAPTCHA v3</strong>, Rate Limiting, <strong>Sentry</strong> runtime observability, OWASP Edge headers, and strict Zod schema validation. </li>
     <li> <strong>🧪 Testing &amp; CI/CD:</strong> <strong>+1,000 automated tests</strong> (<strong>300+</strong> xUnit &amp; Moq tests on .NET 10 Backend with 0 NuGet vulnerabilities + <strong>700+</strong> Frontend tests including Vitest unit tests, MSW integration tests &amp; 21 Playwright E2E flows across 10 specs including mobile responsive audits) and automated <strong>GitHub Actions</strong> CI/CD. </li>
   </ul>
 </div>
@@ -115,7 +115,7 @@
 
 <ul>
   <li>🛠 <strong>Stack:</strong> SvelteKit 2 + Svelte 5 (Runes, TypeScript), <strong>Bun + Elysia</strong> (TypeBox), <strong>Kysely</strong>, <strong>PostgreSQL</strong>, <strong>Eden Treaty</strong>, <strong>Sentry</strong>, <strong>Cloudflare Workers</strong> &amp; <strong>Railway</strong>.</li>
-  <li>🏗 <strong>Architecture &amp; Cloud Deploy:</strong> Decoupled 2-repository ecosystem — Modular <strong>58-component</strong> Svelte 5 SSR/CSR frontend deployed on <strong>Cloudflare Workers</strong> with end-to-end type-safe <strong>Eden Treaty</strong> client and native <strong>Canvas 2D</strong> PNG/PDF exporter; layered Clean Architecture <strong>Elysia + Bun</strong> REST API on <strong>Railway</strong> with <strong>Kysely</strong> (20 migrations), resilient ESPN, 365Scores &amp; RSS providers, and LRU+TTL caching.</li>
+  <li>🏗 <strong>Architecture &amp; Cloud Deploy:</strong> Decoupled 2-repository ecosystem — Modular <strong>58-component</strong> Svelte 5 SSR/CSR frontend deployed on <strong>Cloudflare Workers</strong> with end-to-end type-safe <code>Eden Treaty</code> client and native <code>Canvas 2D</code> PNG/PDF exporter; layered Clean Architecture <strong>Elysia + Bun</strong> REST API on <strong>Railway</strong> with <code>Kysely</code> (20 migrations), resilient ESPN, 365Scores &amp; RSS providers, and <code>LRU+TTL</code> caching.</li>
   <li>⚡ <strong>Core, Bracket Challenge &amp; Multi-League:</strong> Real-time NBA &amp; <strong>LNB Argentina</strong> scoreboards, full boxscores, <strong>Stocks</strong> (STL + BLK) leaders, an <strong>MVP Tracker</strong> with 65-game eligibility &amp; CSV/JSON export, automatic <strong>Playoff Bracket / Play-In</strong> projection, interactive <strong>Bracket Challenge</strong> (#1-#10 seed reordering + PNG/PDF export), and <strong>FIBA Americas Qualifiers</strong>.</li>
   <li>🏆 <strong>History &amp; International Archive:</strong> Complete NBA &amp; ABA archive covering <strong>89</strong> champions and Playoff brackets (1947-2026 + ABA), <strong>25</strong> iconic squads, Top 3 club legends, <strong>632</strong> player bios, <strong>41</strong> LNB titles (1985-2026), plus <strong>19 FIBA World Cups</strong> (1950-2023) and <strong>21 Olympic Games</strong> (1936-2024) with medal tables and special stories.</li>
   <li>🧪 <strong>Testing, Security &amp; Monetization:</strong> Interactive SVG USA/Ontario &amp; OpenStreetMap arena maps, <strong>24</strong> curated stories, OWASP/CSP headers, rate limiting, non-invasive <strong>Mercado Libre Affiliates</strong> monetization (0 CLS), and <strong>+200 automated unit &amp; integration tests</strong> (Bun Test on BackEnd + Vitest on FrontEnd) alongside <strong>+20 Playwright E2E tests</strong> across mobile &amp; desktop.</li>
@@ -138,11 +138,11 @@
 </p>
 
 <ul>
-  <li>🛠 <b>Stack:</b> Astro 5.17+ (Islands Architecture), React 19+, <b>Hono 🔥</b> (High-Performance Backend), PostgreSQL, Drizzle ORM, Ky & Sileo.</li>
-  <li>🏗 <b>Architecture:</b> Astro Islands for selective hydration and maximum TTI, Feature-Based Modular Monolith, and Zero-Pollution Swagger API documentation.</li>
+  <li>🛠 <b>Stack:</b> Astro 5.17+ (Islands Architecture), React 19+, <b>Hono 🔥</b> (High-Performance Backend), PostgreSQL, <code>Drizzle ORM</code>, Ky & Sileo.</li>
+  <li>🏗 <b>Architecture:</b> <code>Astro Islands</code> for selective hydration and maximum TTI, Feature-Based Modular Monolith, and Zero-Pollution Swagger API documentation.</li>
   <li>🔐 <b>Security & Identity:</b> Dual-Token Auth (JWT & Refresh Token Rotation), Google/Facebook Social Handshake, and invisible reCAPTCHA v3 protection.</li>
-  <li>🤖 <b>AI Integration:</b> Specialized <b>OpenRouter (GPT-OSS-120B)</b> cognitive assistant with <b>Real-time SSE Streaming</b> and <b>Streamdown</b> for intelligent product tagging and contextual support.</li>
-  <li>🧪 <b>Ecosystem of Testing (180+ Test Files / 1000+ Tests):</b> A mission-critical suite ensuring 100% logic reliability. Unit/Integration via <b>Vitest & MSW</b>, and 10+ End-to-End flows with <b>Playwright</b>.</li>
+  <li>🤖 <b>AI Integration:</b> Specialized <b>OpenRouter (<code>GPT-OSS-120B</code>)</b> cognitive assistant with <b>Real-time SSE Streaming</b> and <b>Streamdown</b> for intelligent product tagging and contextual support.</li>
+  <li>🧪 <b>Ecosystem of Testing (180+ Test Files / 1000+ Tests):</b> A mission-critical suite ensuring 100% logic reliability. Unit/Integration via <b>Vitest & <code>MSW</code></b>, and 10+ End-to-End flows with <b>Playwright</b>.</li>
 </ul>
 
 <p>
@@ -159,10 +159,10 @@
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack & Engineering:</strong> Powered by <strong>Angular 19+</strong> (Signals and Signals Queries), <strong>Java 21</strong> (Spring Boot 3.5.9), <strong>PostgreSQL</strong>, and <strong>Hibernate</strong> for high-scale data orchestration.</li>
+  <li>🛠 <strong>Stack & Engineering:</strong> Powered by <strong>Angular 19+</strong> (<code>Signals</code> and Signals Queries), <strong>Java 21</strong> (Spring Boot 3.5.9), <strong>PostgreSQL</strong>, and <strong>Hibernate</strong> for high-scale data orchestration.</li>
   <li>🏗️ <strong>Architecture & Performance:</strong> Built under <strong>Layered Clean Architecture</strong> as a modern Reactive SPA, featuring highly optimized database indexing and a high-performance backend.</li>
   <li>⚡ <strong>Smart Core Features:</strong> Intelligent enrollment engine with real-time prerequisite validation, interactive curriculum mapping, and dynamic administrative dashboards.</li>
-  <li>🛡️ <strong>Security & Data Isolation:</strong> Session management via <strong>JWT</strong>, Role-Based Access Control (<strong>RBAC</strong>), and custom <strong>BootId</strong> identification to protect academic data integrity.</li>
+  <li>🛡️ <strong>Security & Data Isolation:</strong> Session management via <code>JWT</code>, Role-Based Access Control (<code>RBAC</code>), and custom <code>BootId</code> identification to protect academic data integrity.</li>
   <li>🧪 <strong>Software Quality (Testing):</strong> Ecosystem verified and shielded by a robust suite of <strong>+800 unit/integration tests</strong> (JUnit 5, Mockito, Spring Boot Test, Karma & Jasmine) and <strong>+10 E2E flows (Cypress)</strong> to ensure zero regression.</li>
 </ul>
 
@@ -184,9 +184,9 @@
 <ul>
   <li>🛠 <strong>Stack:</strong> React 19.1+ (Vite & TypeScript), Node.js 18+ (Express), Prisma 6+ & MySQL.</li>
   <li>🏗 <strong>Architecture:</strong> Strict Layered Architecture (Domain, Services, Repositories) following modern Clean Architecture principles.</li>
-  <li>⚡ <strong>Core Features:</strong> Interactive SVG-based seat selection, dynamic event management, and automated PDF e-ticket generation with QR codes.</li>
-  <li>💸 <strong>Integrations:</strong> Seamless Stripe Checkout integration for handling global payments and AI-integrated support for automated user assistance.</li>
-  <li>🛡️ <strong>Validation:</strong> Robust server-side validation using Zod, comprehensive role guards for administrative isolation, and secure session management.</li>
+  <li>⚡ <strong>Core Features:</strong> Interactive <code>SVG</code>-based seat selection, dynamic event management, and automated PDF e-ticket generation with <code>QR</code> codes.</li>
+  <li>💸 <strong>Integrations:</strong> Seamless <code>Stripe Checkout</code> integration for handling global payments and AI-integrated support for automated user assistance.</li>
+  <li>🛡️ <strong>Validation:</strong> Robust server-side validation using <code>Zod</code>, comprehensive role guards for administrative isolation, and secure session management.</li>
 </ul>
 
 <p>
@@ -207,8 +207,8 @@
 
 <ul>
   <li>🛠 <strong>Stack & Ecosystem:</strong> React 19 (Vite), Fastify (Node.js), TypeScript, pnpm Workspaces, and Vanilla CSS (Glassmorphism).</li>
-  <li>🏗 <strong>Architecture:</strong> High-performance Monorepo combining a modular Fastify API backend with a lightweight, autonomous React frontend. Features an advanced hybrid data fetching strategy using Octokit (GraphQL + REST).</li>
-  <li>⚡ <strong>Dynamic Core:</strong> Real-time on-the-fly SVG generation engine with TTLCache, enabling users to embed complex dashboards directly into any Markdown file without JavaScript.</li>
+  <li>🏗 <strong>Architecture:</strong> High-performance Monorepo combining a modular Fastify API backend with a lightweight, autonomous React frontend. Features an advanced hybrid data fetching strategy using <code>Octokit</code> (<code>GraphQL + REST</code>).</li>
+  <li>⚡ <strong>Dynamic Core:</strong> Real-time on-the-fly <code>SVG</code> generation engine with <code>TTLCache</code>, enabling users to embed complex dashboards directly into any Markdown file without JavaScript.</li>
   <li>🎨 <strong>UI/UX:</strong> Mobile-first pure CSS design featuring native Multi-Theme support (Dark/Light) and hot-swappable i18n (5 languages), with all components rigorously optimized.</li>
   <li>🛡️ <strong>Quality & Security:</strong> Hardened API (Helmet, Rate Limiting), strict zero-regression strategy with 100% test coverage (Vitest + React Testing Library), CI/CD pipelines with SonarCloud Quality Gates, and seamless deployments to Vercel (Edge) and Railway.</li>
 </ul>
@@ -230,14 +230,14 @@
 
 <ul>
   <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, MediaPipe 1.2 (Tasks API), NumPy 2.4, <b>pystray</b> 0.19, <b>uv</b> (pyproject.toml + uv.lock) & <b>pytest</b> 9.2 (44 tests).</li>
-  <li>🏗 <b>Architecture & Background Mode:</b> Decoupled pipeline (camera, detectors, geometry, ui, actions) with shared BGR→RGB inference, per-stage FPS benchmarking, detached <b>System Tray</b> execution, Eco idle-throttling, headless rendering, and active-window auto-profile switching.</li>
-  <li>🎨 <b>Interactive 2D & 3D Air Canvases:</b> Smooth 2D air drawing (OneEuroFilter2D) with geometric corrector, <i>Auto-Shape</i>, and PNG export, plus a NumPy 3D perspective engine supporting 7 solids with guided drawing-to-3D creation, rotation, and bimanual scaling.</li>
-  <li>🖱️ <b>Touchless Control & Action Engine:</b> Native Windows input via ctypes featuring a floating <b>Hand Scroller</b>, <b>Full Air Mouse</b> (intent-pose gating, anti-jump click freeze, ESC safety lock), hands-free <b>Blink Scroll & Wink Clicks</b>, and profile-driven actions (actions.json).</li>
+  <li>🏗 <b>Architecture & Background Mode:</b> Decoupled pipeline (camera, detectors, geometry, ui, actions) with shared <code>BGR→RGB</code> inference, per-stage FPS benchmarking, detached <b>System Tray</b> execution, Eco idle-throttling, headless rendering, and active-window auto-profile switching.</li>
+  <li>🎨 <b>Interactive 2D & 3D Air Canvases:</b> Smooth 2D air drawing (<code>OneEuroFilter2D</code>) with geometric corrector, <i>Auto-Shape</i>, and PNG export, plus a NumPy 3D perspective engine supporting 7 solids with guided drawing-to-3D creation, rotation, and bimanual scaling.</li>
+  <li>🖱️ <b>Touchless Control & Action Engine:</b> Native Windows input via <code>ctypes</code> featuring a floating <b>Hand Scroller</b>, <b>Full Air Mouse</b> (intent-pose gating, anti-jump click freeze, ESC safety lock), hands-free <b>Blink Scroll & Wink Clicks</b>, and profile-driven actions (<code>actions.json</code>).</li>
   <li>👁️ <b>Real-Time Vision & Shape Inspector:</b> Dual-hand 21-landmark tracking, 478-point face & iris mesh (EAR, blinks, gaze, head pose), 33-point body posture, and adaptive 2D geometric shape detection with live area, perimeter, and angle inspection.</li>
 </ul>
 
 <p>
-  <em>This repository is currently maintained privately.</strong>.</em>
+  <em>This repository is currently maintained privately.</em>
 </p>
 
 <hr />
@@ -251,9 +251,9 @@
 </p>
 
 <ul>
-  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, YOLOv8 (<b>ONNX Runtime</b>), MediaPipe 1.2 (EfficientDet-Lite2), NumPy 2.4, <b>Win32 GDI</b>, <b>FPDF2</b>, Matplotlib, <b>uv</b> &amp; <b>pytest</b> (72 tests).</li>
-  <li>🏗 <b>Architecture &amp; Real-Time Pipeline:</b> Decoupled capture, detection, tracking, and analytics layers featuring non-blocking daemon inference, 2D Kalman + PyrLK sequential recovery, scene-cut resets, per-stage FPS benchmarking, and synchronized MP4 + JSONL recording.</li>
-  <li>⚽ <b>Sports Analytics (Broadcast Football):</b> HSV + CIE Lab convex pitch hull excluding stands, 18D torso-and-short color descriptors for striped kits, 2-NN referee isolation, strict goal-area goalkeeper rules, hybrid ball tracking, and live possession HUD.</li>
+  <li>🛠 <b>Stack:</b> Python 3.11, OpenCV 5.1, YOLOv8 (<code>ONNX Runtime</code>), MediaPipe 1.2 (EfficientDet-Lite2), NumPy 2.4, <b>Win32 GDI</b>, <b>FPDF2</b>, Matplotlib, <b>uv</b> &amp; <b>pytest</b> (72 tests).</li>
+  <li>🏗 <b>Architecture &amp; Real-Time Pipeline:</b> Decoupled capture, detection, tracking, and analytics layers featuring non-blocking daemon inference, 2D Kalman + <code>PyrLK</code> sequential recovery, scene-cut resets, per-stage FPS benchmarking, and synchronized <code>MP4 + JSONL</code> recording.</li>
+  <li>⚽ <b>Sports Analytics (Broadcast Football):</b> <code>HSV + CIE Lab</code> convex pitch hull excluding stands, 18D torso-and-short color descriptors for striped kits, 2-NN referee isolation, strict goal-area goalkeeper rules, hybrid ball tracking, and live possession HUD.</li>
   <li>🚗 <b>Urban Traffic &amp; PDF Reports:</b> Classified multi-vehicle counting, 2.0s periodic color re-validation, stopped and <i>WRONG WAY</i> alerts with evidence crops, homography speed estimation, and automated 220 DPI multi-page PDF reports + CSV/JSON.</li>
   <li>🏪 <b>Retail Flow &amp; Offline Evaluation:</b> Doorway foot-crossing detection with nested-box suppression (IN/OUT, unique visitors, dwell time, occupancy), interactive mouse LINE/ROI editor, plus offline YOLO crop extraction and Precision/Recall/F1/MOTA evaluation.</li>
 </ul>
@@ -275,10 +275,10 @@
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> .NET 8 (Blazor WebAssembly & WinForms), ASP.NET Core 8 Web API, SQL Server, EF Core & ADO.NET.</li>
-  <li>🏗 <strong>Architecture:</strong> Layered Clean Architecture with Repository + Unit of Work patterns and a shared ApiClient for unified logic.</li>
+  <li>🛠 <strong>Stack:</strong> .NET 8 (<code>Blazor WebAssembly</code> & WinForms), ASP.NET Core 8 Web API, SQL Server, EF Core & ADO.NET.</li>
+  <li>🏗 <strong>Architecture:</strong> Layered Clean Architecture with Repository + <code>Unit of Work</code> patterns and a shared <code>ApiClient</code> for unified logic.</li>
   <li>⚡ <strong>Core Features:</strong> Real-time inventory tracking, multi-client support, and automated business report generation (PDF/PNG).</li>
-  <li>📊 <strong>Advanced Logic:</strong> High-performance data visualization with ScottPlot, custom business metrics, and optimized EF Core query patterns.</li>
+  <li>📊 <strong>Advanced Logic:</strong> High-performance data visualization with <code>ScottPlot</code>, custom business metrics, and optimized EF Core query patterns.</li>
   <li>🛡️ <strong>Infrastructure:</strong> Secure JWT authentication, data isolation for sub-administrative roles, and robust error handling for mission-critical operations.</li>
 </ul>
 
@@ -297,10 +297,10 @@
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> .NET 10 (LTS), C# 14, <strong>WinUI 3 (Windows App SDK)</strong>, ASP.NET Core 10 Minimal APIs, EF Core 10, <strong>SQLite</strong>, QuestPDF (SVG charts) &amp; ClosedXML.</li>
-  <li>🏗 <strong>Architecture:</strong> Strict 8-project Clean Architecture with strict MVVM (CommunityToolkit.Mvvm, 10 native views, ADR-008 UI/Data isolation), Rich Domain Model, Repository + Unit of Work, and persistent offline cache (CotizacionCache &amp; PortafolioSnapshot).</li>
+  <li>🛠 <strong>Stack:</strong> .NET 10 (LTS), C# 14, <code>WinUI 3</code> (Windows App SDK), ASP.NET Core 10 Minimal APIs, EF Core 10, <strong>SQLite</strong>, QuestPDF (SVG charts) &amp; ClosedXML.</li>
+  <li>🏗 <strong>Architecture:</strong> Strict 8-project Clean Architecture with strict MVVM (CommunityToolkit.Mvvm, 10 native views, ADR-008 UI/Data isolation), Rich Domain Model, Repository + Unit of Work, and persistent offline cache (<code>CotizacionCache</code> &amp; PortafolioSnapshot).</li>
   <li>⚡ <strong>Financial Engine:</strong> Weighted-average cost basis (PPP), dedicated <strong>Realized P&amp;L</strong> for partial/full sales, <strong>Portfolio Rebalance Simulator</strong>, <strong>Argentine Annual Tax Summary (31/12)</strong>, 6 live market desks + 8 global exchange schedules, and dual Offline/AI (OpenRouter) Excel/CSV import.</li>
-  <li>🔐 <strong>Windows 11 Native Experience:</strong> Optional <strong>Windows Hello / PIN / CredUI</strong> startup lock, background price alerts with native <strong>Windows 11 Toast notifications</strong>, instant <strong>Ctrl+H Privacy Mode</strong>, and 1-click safe SQLite Backup/Restore (.db).</li>
+  <li>🔐 <strong>Windows 11 Native Experience:</strong> Optional <strong>Windows Hello / PIN / CredUI</strong> startup lock, background price alerts with native <strong>Windows 11 Toast notifications</strong>, instant <code>Ctrl+H</code> Privacy Mode, and 1-click safe SQLite Backup/Restore (<code>.db</code>).</li>
   <li>🧪 <strong>Testing &amp; CI/CD:</strong> <strong>208/208 automated unit &amp; integration tests</strong> (xUnit, Moq &amp; SQLite in-memory), 0 NuGet vulnerabilities, and automated <strong>GitHub Actions</strong> CI with coverage reporting.</li>
 </ul>
 
@@ -319,11 +319,11 @@
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> Jakarta EE 10 (Servlets & JSP), Apache Tomcat 10.1+, MySQL & Maven.</li>
-  <li>🏗 <strong>Architecture:</strong> Strict MVC implementation with Jakarta Server Pages for server-side rendering and DAO patterns for data isolation.</li>
+  <li>🛠 <strong>Stack:</strong> <code>Jakarta EE 10</code> (Servlets & JSP), Apache Tomcat 10.1+, MySQL & Maven.</li>
+  <li>🏗 <strong>Architecture:</strong> Strict MVC implementation with Jakarta Server Pages for server-side rendering and <code>DAO</code> patterns for data isolation.</li>
   <li>⚡ <strong>Core Features:</strong> Project lifecycle management, real-time funding evolution tracking, and an advanced moderation engine for administrators.</li>
-  <li>💸 <strong>Fintech Logic:</strong> Seamless Stripe Checkout integration for simplified global donations and anti-fraud balance validation.</li>
-  <li>🛡️ <strong>Security:</strong> Granular RBAC filters, secure session management, and project-level isolation to ensure data integrity across the platform.</li>
+  <li>💸 <strong>Fintech Logic:</strong> Seamless <code>Stripe Checkout</code> integration for simplified global donations and anti-fraud balance validation.</li>
+  <li>🛡️ <strong>Security:</strong> Granular <code>RBAC</code> filters, secure session management, and project-level isolation to ensure data integrity across the platform.</li>
 </ul>
 
 <p>
@@ -341,9 +341,9 @@
 </p>
 
 <ul>
-  <li>🛠 <strong>Methodology Focus:</strong> Strict adherence to Double Loop TDD (ATDD + Unit TDD) with a "no test, no code" policy, Semantic Commits, and role rotation during development.</li>
+  <li>🛠 <strong>Methodology Focus:</strong> Strict adherence to <code>Double Loop TDD</code> (ATDD + Unit TDD) with a "no test, no code" policy, Semantic Commits, and role rotation during development.</li>
   <li>🏗 <strong>Architecture:</strong> Pure Clean Architecture with a strict decoupling of the UI (Presentation Layer) from the Domain Layer, making the core business rules 100% testable without DOM dependencies.</li>
-  <li>🧪 <strong>Testing Ecosystem:</strong> BDD specifications written in Gherkin, automated End-to-End (E2E) testing with Playwright, and lightning-fast unit tests using Vitest.</li>
+  <li>🧪 <strong>Testing Ecosystem:</strong> BDD specifications written in <code>Gherkin</code>, automated End-to-End (E2E) testing with <code>Playwright</code>, and lightning-fast unit tests using <code>Vitest</code>.</li>
   <li>⚙️ <strong>CI/CD & Quality:</strong> Fully automated CI/CD pipeline orchestrated via GitHub Actions, integrating SonarQube for static code analysis and Codecov for rigorous test coverage metrics, deploying automatically to GitHub Pages.</li>
   <li>💻 <strong>Stack:</strong> TypeScript, Vanilla HTML5/CSS3 (SVG animations), Vite, and pnpm.</li>
 </ul>
@@ -367,9 +367,9 @@
 
 <ul>
   <li>🛠 <strong>Stack:</strong> Decoupled 2-repository ecosystem — <strong>Android Native</strong> (Kotlin 2.2.10, AGP 9.4.1, Jetpack Compose Material 3, Retrofit 2, Coil, FCM) + <strong>Backend API</strong> (Node.js 22, Express 5.2, TypeScript 5.9, Prisma 5.21, PostgreSQL 16, Docker).</li>
-  <li>🏗 <strong>Architecture & Logic:</strong> <strong>4-layer Clean Architecture + MVVM</strong> with Type-Safe Navigation (7 role-based graphs) and manual DI (AppContainer) on Android; <strong>15-module Domain Backend (12-file blueprint)</strong> with atomic prisma.$transaction anti-overbooking, node-cron jobs, and Code-First OpenAPI 3.1 via Zod.</li>
-  <li>🗺️ <strong>Maps, QR & Offline Resilience:</strong> Dual hybrid map engine (<strong>Google Maps Compose + OpenStreetMap osmdroid</strong> with LruCache), live <strong>CameraX + ML Kit</strong> QR scanner, <strong>ZXing</strong> QR generator, <strong>AES-256-GCM (AndroidKeyStore + DataStore)</strong> encrypted offline cache, and zero-latency in-memory Demo Mode.</li>
-  <li>🛡️ <strong>Payments, AI & Security:</strong> JWT + Google OAuth 2.0 + reCAPTCHA v2, <strong>Mercado Pago Checkout Pro</strong> (HMAC-SHA256 webhooks, estacionar:// Deep Links, tiered refunds), <strong>Google Wallet Passes</strong> (JWT RS256), <strong>Firebase Cloud Messaging</strong>, <strong>OpenRouter AI</strong> request evaluation, Cloudinary streaming uploads, and <strong>PDFKit / ExcelJS</strong> executive reports.</li>
+  <li>🏗 <strong>Architecture & Logic:</strong> <strong>4-layer Clean Architecture + MVVM</strong> with Type-Safe Navigation (7 role-based graphs) and manual DI (AppContainer) on Android; <strong>15-module Domain Backend (12-file blueprint)</strong> with atomic <code>prisma.$transaction</code> anti-overbooking, <code>node-cron</code> jobs, and Code-First OpenAPI 3.1 via Zod.</li>
+  <li>🗺️ <strong>Maps, QR & Offline Resilience:</strong> Dual hybrid map engine (<strong>Google Maps Compose + OpenStreetMap osmdroid</strong> with LruCache), live <strong>CameraX + ML Kit</strong> QR scanner, <strong>ZXing</strong> QR generator, <code>AES-256-GCM</code> (AndroidKeyStore + DataStore) encrypted offline cache, and zero-latency in-memory Demo Mode.</li>
+  <li>🛡️ <strong>Payments, AI & Security:</strong> JWT + Google OAuth 2.0 + reCAPTCHA v2, <strong>Mercado Pago Checkout Pro</strong> (HMAC-SHA256 webhooks, <code>estacionar://</code> Deep Links, tiered refunds), <strong>Google Wallet Passes</strong> (JWT RS256), <strong>Firebase Cloud Messaging</strong>, <strong>OpenRouter AI</strong> request evaluation, Cloudinary streaming uploads, and <strong>PDFKit / ExcelJS</strong> executive reports.</li>
   <li>🧪 <strong>Testing & Quality:</strong> Zero-regression suite with <strong>1,456 Backend tests</strong> (124 files, Vitest + Supertest) and <strong>122 Android tests</strong> (37 files: 26 JVM + 11 Compose UI/E2E), automated <strong>GitHub Actions</strong> CI/CD, and <strong>SonarCloud</strong> Quality Gates (≥ 80% coverage, Security Rating A).</li>
 </ul>
 
@@ -388,10 +388,10 @@
 </p>
 
 <ul>
-  <li>🛠 <strong>Stack:</strong> .NET MAUI, C# 12, XAML & SQLite.</li>
-  <li>🏗 <strong>Architecture:</strong> Strict MVVM (Model-View-ViewModel) design ensuring clean separation of concerns and scalability.</li>
+  <li>🛠 <strong>Stack:</strong> <code>.NET MAUI</code>, C# 12, XAML & <code>SQLite</code>.</li>
+  <li>🏗 <strong>Architecture:</strong> Strict <code>MVVM</code> (Model-View-ViewModel) design ensuring clean separation of concerns and scalability.</li>
   <li>⚡ <strong>Core Features:</strong> Automated GPA/Academic average calculations, intelligent grade categorization, and dynamic performance dashboards.</li>
-  <li>📂 <strong>Smart Organization:</strong> Advanced data grouping via CollectionView for optimized navigation and clarity of academic records.</li>
+  <li>📂 <strong>Smart Organization:</strong> Advanced data grouping via <code>CollectionView</code> for optimized navigation and clarity of academic records.</li>
   <li>💾 <strong>Infrastructure:</strong> Local-first persistence using SQLite for maximum reliability and offline data integrity.</li>
 </ul>
 
@@ -410,11 +410,11 @@ The first modern Formula 1 statistics platform designed to centralize live race 
 </p>
 
 <ul>
-  <li> 🏗️ <b>Architecture & Stack:</b> Monorepo ecosystem based on <b>Kotlin Multiplatform (KMP)</b> and <b>Gradle Multi-project</b>, utilizing <b>Ktor</b> for a high-performance asynchronous backend and <b>Jetpack Compose</b> for a native and reactive Android interface. </li>
-  <li> ⚡ <b>Core Features:</b> Real-time Grand Prix tracking via <b>Ktor WebSockets</b>, detailed sector-by-sector performance analysis, and automated management of the official season calendar. </li>
+  <li> 🏗️ <b>Architecture & Stack:</b> Monorepo ecosystem based on <code>Kotlin Multiplatform (KMP)</code> and <b>Gradle Multi-project</b>, utilizing <b>Ktor</b> for a high-performance asynchronous backend and <code>Jetpack Compose</code> for a native and reactive Android interface. </li>
+  <li> ⚡ <b>Core Features:</b> Real-time Grand Prix tracking via <code>Ktor WebSockets</code>, detailed sector-by-sector performance analysis, and automated management of the official season calendar. </li>
   <li> 🏆 <b>Historical Logic:</b> Comprehensive achievements engine designed for tracking World Championships, podiums, and pole positions, with a filtering system based on historical Big Data since 1950. </li>
   <li> 🔮 <b>Prediction Engine:</b> Advanced server-side algorithm combining historical data with live telemetry to calculate podium probabilities, pit stop windows, and race outcomes. </li>
-  <li> 📊 <b>Content Engine:</b> Dynamic constructor wikis detailing technical specifications, chassis evolution, and historical milestones, synchronized between server and client via <b>Ktor Serialization</b>. </li>
+  <li> 📊 <b>Content Engine:</b> Dynamic constructor wikis detailing technical specifications, chassis evolution, and historical milestones, synchronized between server and client via <code>Ktor Serialization</code>. </li>
 </ul>
 
 <p>
