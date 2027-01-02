@@ -48,22 +48,22 @@
 ### ⚙️ Backend & Architecture
 
 - **Node.js**, **Bun**, **Elysia**, **Fastify**, **Hono**, **Express**, **.NET 10 (ASP.NET Core Minimal APIs)**, **Spring Boot**, **Jakarta EE**
-- **Architecture:** Clean Architecture, Feature-Based Modular Monolith, Layered Design, 7-File Blueprint, REST & GraphQL APIs
+- **Architecture:** Clean Architecture, Feature-Based Modular Monolith, Layered Design, 7-File Blueprint, Feature Flags (RBAC & Module Toggles), REST & GraphQL APIs
 - **Logic & Validation:** Zod (Strict Schema Validation), **TypeBox**, **JWE** (Encrypted Auth) & JWT (Dual-Token Auth), OpenAPI (Swagger 3.0)
 
 ### 💻 Frontend, Mobile & Desktop
 
-- **React**, **SvelteKit 2**, **Svelte 5 (Runes)**, **Astro**, **Next.js**, **Angular**, **Jetpack Compose**, **React Native**, **WinUI 3**, **Blazor WASM**, **Windows Forms**
-- **UI & State:** TanStack Query (v5), Eden Treaty, Nanostores (Atomic), Zustand, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Chart.js, Streamdown, Sileo
+- **React 19**, **SvelteKit 2**, **Svelte 5 (Runes)**, **Astro 7**, **Next.js**, **Angular**, **Jetpack Compose**, **React Native**, **WinUI 3**, **Blazor WASM**, **Windows Forms**
+- **UI & State:** TanStack Query (v5), Eden Treaty, Nanostores (Atomic), Zustand, Ky, Material UI, CSS Modules, Vanilla CSS (Glassmorphism), Recharts, Chart.js, Lucide, Streamdown, Sileo
 - **Core Strategy:** Islands Architecture (Selective Hydration), Mobile-First, SEO-First
 
 ### 🗄️ Databases & Infrastructure
 
 - **PostgreSQL**, **MySQL**, **SQL Server**, **SQLite**, **Cloudinary** (Asset Management)
 - **ORM / Tooling:** **Kysely**, Prisma, Drizzle ORM, EF Core 10, Hibernate, ADO.NET, QuestPDF, ClosedXML
-- **Testing Ecosystem:** Playwright (E2E), Cypress (E2E), Vitest, **Bun Test**, React Testing Library, MSW (Semantic Mocking), Faker.js, Karma, Jasmine, xUnit, Moq, JUnit 5, Mockito
+- **Testing Ecosystem:** Playwright (E2E Desktop & Mobile), Cypress (E2E), Vitest, **Bun Test**, React Testing Library, MSW (Semantic Mocking), Faker.js, Karma, Jasmine, xUnit, Moq, JUnit 5, Mockito
 - **DevOps & Cloud:** GitHub Actions (CI/CD), **Cloudflare Workers**, Vercel, Railway, Docker, MonsterASP.NET, pnpm Workspaces, Maven
-- **Quality & Security:** Sentry(Observability), SonarQube / SonarCloud (Quality Gates), Google OAuth 2.0 & reCAPTCHA v3, Helmet, Rate Limiting
+- **Quality & Security:** Sentry (Observability), SonarQube / SonarCloud (Quality Gates), Google OAuth 2.0 & reCAPTCHA v3, Helmet, Rate Limiting
 
 ### 🔄 Methodologies & Practices
 
